@@ -1,6 +1,6 @@
 # Biblioteca Musical — pacotes
 
-Pacotes opcionais baixados pelo app [Biblioteca Musical](https://github.com/HyakoV3/biblioteca-musical). Este repositório guarda **só** os pacotes de **sons gravados**; o app confere o tamanho e o SHA-256 de cada arquivo antes de instalar.
+Pacotes opcionais baixados pelo app [Biblioteca Musical](https://github.com/HyakoV3/biblioteca-musical). Este repositório guarda os pacotes de **sons gravados**, o **hinário** e as **partituras**; o app confere o tamanho e o SHA-256 de cada arquivo antes de instalar.
 
 ## Sons gravados
 
@@ -12,4 +12,11 @@ Conferir o download: `sha256sum -c SHA256SUMS`.
 
 ## Hinário e partituras
 
-Não estão aqui: continuam num servidor próprio, por serem transcrições de terceiros.
+Também são releases deste repositório (o app confere o tamanho e o SHA-256 de cada arquivo, que vêm no manifesto dele, antes de instalar):
+
+- **Hinário:** `hinario-<sha8>.json` (formato em `docs/FORMATO.md` do app). O atual é `hinario-f86b9765`; o `hinario-eca41c3f`, anterior, continua publicado para as versões do app que ainda o baixam.
+- **Partituras (SVG, um zip por tom):** `partituras-fcb6ca0f` (Dó), `partituras-sol-c2fe6100`, `partituras-re-fefb918c`, `partituras-fa-295e1430`, `partituras-mib-2s-8e129ea7`, `partituras-la-e462f089` e `partituras-sib-b31cec3e`.
+
+Cada release traz o SHA-256 do arquivo nas notas. Para conferir um download: `sha256sum <arquivo>` e comparar com o valor das notas. O nome de um arquivo publicado nunca é reaproveitado: conteúdo novo sai com nome novo (o início do SHA-256 vai no nome).
+
+São transcrições de terceiros.
