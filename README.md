@@ -14,7 +14,7 @@ Conferir o download: `sha256sum -c SHA256SUMS`.
 
 Também são releases deste repositório (o app confere o tamanho e o SHA-256 de cada arquivo, que vêm no manifesto dele, antes de instalar):
 
-- **Hinário:** `hinario-<sha8>.json` (formato em `docs/FORMATO.md` do app). O atual é `hinario-f86b9765`; o `hinario-eca41c3f`, anterior, continua publicado para as versões do app que ainda o baixam.
+- **Hinário:** `hinario-<sha8>.json` (formato em `docs/FORMATO.md` do app). O atual é `hinario-b9921ba9`; os anteriores (`hinario-cd21951e`, `hinario-f86b9765`, `hinario-eca41c3f`) continuam publicados para as versões do app que ainda os baixam.
 - **Partituras (SVG, um zip por tom):** `partituras-fcb6ca0f` (Dó), `partituras-sol-c2fe6100`, `partituras-re-fefb918c`, `partituras-fa-295e1430`, `partituras-mib-2s-8e129ea7`, `partituras-la-e462f089` e `partituras-sib-b31cec3e`.
 
 Cada release traz o SHA-256 do arquivo nas notas. Para conferir um download: `sha256sum <arquivo>` e comparar com o valor das notas. O nome de um arquivo publicado nunca é reaproveitado: conteúdo novo sai com nome novo (o início do SHA-256 vai no nome).
