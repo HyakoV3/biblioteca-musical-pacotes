@@ -15,7 +15,7 @@ Conferir o download: `sha256sum -c SHA256SUMS`.
 Também são releases deste repositório (o app confere o tamanho e o SHA-256 de cada arquivo, que vêm no manifesto dele, antes de instalar):
 
 - **Hinário:** `hinario-<sha8>.json` (formato em `docs/FORMATO.md` do app). O atual é `hinario-216d175c`; os anteriores (`hinario-b9921ba9`, `hinario-cd21951e`, `hinario-f86b9765`, `hinario-eca41c3f`) continuam publicados para as versões do app que ainda os baixam.
-- **Partituras (SVG, um zip por tom):** `partituras-fcb6ca0f` (Dó), `partituras-sol-c2fe6100`, `partituras-re-fefb918c`, `partituras-fa-295e1430`, `partituras-mib-2s-8e129ea7`, `partituras-la-e462f089` e `partituras-sib-b31cec3e`.
+- **Partituras (SVG, um zip por tom):** as atuais, com a numeração dos compassos corrigida (2026-12-05), são `partituras-749eef25` (Dó), `partituras-re-d6b04a16`, `partituras-mib-2s-a0bc817e`, `partituras-fa-0299ca5a`, `partituras-sol-4ba52065`, `partituras-la-a822edc0` e `partituras-sib-aa53fee7`. As anteriores (`partituras-fcb6ca0f`, `partituras-re-fefb918c`, `partituras-mib-2s-8e129ea7`, `partituras-fa-295e1430`, `partituras-sol-c2fe6100`, `partituras-la-e462f089` e `partituras-sib-b31cec3e`) continuam publicadas para as versões do app que ainda as baixam.
 
 Cada release traz o SHA-256 do arquivo nas notas. Para conferir um download: `sha256sum <arquivo>` e comparar com o valor das notas. O nome de um arquivo publicado nunca é reaproveitado: conteúdo novo sai com nome novo (o início do SHA-256 vai no nome).
 
