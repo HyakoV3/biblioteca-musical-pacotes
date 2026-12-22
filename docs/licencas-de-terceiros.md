@@ -4,7 +4,7 @@ Procedência, licença e risco de cada obra que entra num pacote gerado neste re
 
 Os créditos do **pacote de exemplo embutido no app** (5 hinos de domínio público, Leipzig) ficam no repositório do app: <https://github.com/HyakoV3/biblioteca-musical/blob/main/docs/licencas-de-terceiros.md>.
 
-Os trechos abaixo vieram de `docs/licencas-de-terceiros.md` do app (histórico preservado em `fontes/`); o comando do gerador (`tools/gerar-exemplo.py`) ainda morava no app quando foram escritos.
+Os trechos abaixo vieram de `docs/licencas-de-terceiros.md` do app (histórico preservado em `fontes/`). O gerador (`tools/gerar-exemplo.py`) já mora aqui.
 
 ## Transcrições dos hinos: Enéias Ramos (Hinário 5, em MuseScore)
 

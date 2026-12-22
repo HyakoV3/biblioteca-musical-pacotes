@@ -1,0 +1,7 @@
+# Versão EXATA do Rust do conversor (tools/mscx2json) e do CI. Mudar a versão é um commit (nem o Dependabot nem um novo `stable` mexem aqui).
+# Mantenha igual à do app (rust-toolchain.toml de https://github.com/HyakoV3/biblioteca-musical) para o mesmo clippy nos dois lados.
+# `rustup toolchain install` (sem argumentos) instala exatamente isto.
+[toolchain]
+channel = "1.99.1"
+profile = "minimal"
+components = ["rustfmt", "clippy"]
