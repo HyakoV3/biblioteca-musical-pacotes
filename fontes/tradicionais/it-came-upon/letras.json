@@ -1,0 +1,79 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final junta os fragmentos de fontes/tradicionais/*/ no letras.json único. Cada marca é uma nota do soprano com sílaba ('sil-' continua a palavra). Procedência e riscos: ficha.md desta pasta.",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 9,
+      "titulo": "It Came Upon the Midnight Clear",
+      "titulos": {
+        "pt": "Veio sobre a clara meia-noite",
+        "es": "Vino en la clara medianoche"
+      },
+      "letrista": "Edmund Hamilton Sears (1849)",
+      "compositor": "Richard Storrs Willis (1850)",
+      "ly": "carol.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 85,
+      "estrofes": [
+        [
+          "It came up- on _ the mid- night clear,",
+          "That glor- _ ious song _ of old,",
+          "From an- gels bend- _ ing near the earth,",
+          "To touch their harps _ of gold;",
+          "\"Peace on the earth, _ good will _ to men,",
+          "From Heav- en's all gra- _ cious King.\"",
+          "The world in so- _ lemn still- ness lay,",
+          "To hear the an- _ gels sing."
+        ],
+        [
+          "Still through the clo- _ ven skies they come",
+          "With peace- _ ful wings _ un- furled,",
+          "And still their hea- ven- ly mu- sic floats",
+          "O'er all the wea- _ ry world;",
+          "A- bove its sad _ and low- _ ly plains,",
+          "They bend _ on hov- _ 'ring wing,",
+          "And ev- er ov- er its Ba- bel sounds",
+          "The bless- ed an- _ gels sing."
+        ],
+        [
+          "Yet with the woes _ of sin and strife",
+          "The world _ has suf- _ fered long;",
+          "Be- neath the an- _ gel strain have rolled",
+          "Two thou- sand years _ of wrong;",
+          "And man, at war _ with man, _ hears not",
+          "The love‐ _ song which _ they bring;",
+          "O hush the noise, _ ye men of strife",
+          "And hear the an- _ gels sing."
+        ],
+        [
+          "And ye, be- neath _ life's crush- ing load,",
+          "Whose forms _ are bend- _ ing low,",
+          "Who toil a- long _ the climb- ing way",
+          "With pain- ful steps _ and slow,",
+          "Look now! for glad _ and gold- _ en hours",
+          "Come swift- _ ly on _ the wing.",
+          "O rest be- side _ the wear- y road,",
+          "And hear the an- _ gels sing!"
+        ],
+        [
+          "For lo! the days _ are has- t'ning on,",
+          "By pro- _ phet‐ bards _ fore- told,",
+          "When with the ev- _ er circ- ling years",
+          "Comes round the age _ of gold;",
+          "When peace shall ov- _ er all _ the earth",
+          "Its an- _ cient splen- _ dors fling,",
+          "And the whole world _ send back the song",
+          "Which now the an- _ gels sing."
+        ]
+      ]
+    }
+  ]
+}
