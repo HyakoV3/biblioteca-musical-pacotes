@@ -82,4 +82,6 @@ jobs:
           "$py" tools/gerar-exemplo.py --fontes fontes/tradicionais --saida "$RUNNER_TEMP/tradicionais" --id tradicionais --nome "Hinos tradicionais" --partituras --aplicar
           "$py" tools/validar-hinario.py "$RUNNER_TEMP/exemplo/hinario.json" "$RUNNER_TEMP/tradicionais/hinario.json"
           test "$(ls "$RUNNER_TEMP/exemplo/partituras" | wc -l)" -eq 10
-          test "$(ls "$RUNNER_TEMP/tradicionais/partituras" | wc -l)" -eq 8
+          # duas partituras (retrato e paisagem) por hino, qualquer que seja o número de hinos do pacote
+          n=$("$py" -c "import json,sys; print(len(json.load(open(sys.argv[1]))['hinos']))" "$RUNNER_TEMP/tradicionais/hinario.json")
+          test "$(ls "$RUNNER_TEMP/tradicionais/partituras" | wc -l)" -eq "$((2 * n))"
