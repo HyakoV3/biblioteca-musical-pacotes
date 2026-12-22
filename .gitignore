@@ -4,3 +4,7 @@ content/
 __pycache__/
 *.pyc
 .pytest_cache/
+/tools/mscx2json/target
+sons-fonte/
+app/
+node_modules/

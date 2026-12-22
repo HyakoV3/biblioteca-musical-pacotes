@@ -21,4 +21,6 @@ Hinos (número no pacote): 1 `silent-night`, 2 `abide-with-me`, 3 `adeste-fidele
 python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta temporária> --id tradicionais --nome "Hinos tradicionais" --partituras --aplicar
 ```
 
-O `gerar-exemplo.py` (com o conversor `mscx2json` e o pacote Python `verovio`) ainda mora no repositório do app e será movido para cá (I-72); até lá, rode-o de lá apontando `--fontes` para esta pasta. O resultado (`hinario.json` e `partituras/*.svg`) é aceito pelo leitor do app (conferido com o teste `arquivo_real_de_amostra_e_aceito`).
+O `gerar-exemplo.py` precisa do `cargo` (compila o conversor `tools/mscx2json`) e, para os SVG, do pacote Python `verovio` (versão fixada em `requirements.txt`). Os `.mscx` e o MusicXML intermediários vão para `<saida>/fontes/`. O resultado (`hinario.json` e `partituras/*.svg`) é aceito pelo leitor do app (conferido com o teste `arquivo_real_de_amostra_e_aceito`).
+
+`fontes/exemplo/` guarda as fontes do **pacote de exemplo** que o app embute (5 hinos do Mutopia, com `letras.json` e os `.mscx`/`.musicxml` gerados); o pacote pronto fica no app. Ver `docs/pacote-de-exemplo.md`.
