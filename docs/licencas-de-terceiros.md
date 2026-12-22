@@ -1,10 +1,21 @@
 # Licenças de terceiros dos pacotes
 
-Procedência, licença e risco de cada obra que entra num pacote gerado neste repositório. Cada hino de `fontes/tradicionais/<hino>/` tem também a sua `ficha.md` (autores, óbitos, edição datada, SHA-256 e o que falta provar). O código deste repositório é MIT (`LICENSE`, quando existir); os materiais abaixo mantêm a licença própria.
+Procedência, licença e risco de cada obra que entra num pacote gerado neste repositório (a seção do hinário e do transcritor Enéias Ramos é cópia da do app, que continua com a dele). Cada hino de `fontes/tradicionais/<hino>/` tem também a sua `ficha.md` (autores, óbitos, edição datada, SHA-256 e o que falta provar). O código deste repositório é MIT (`LICENSE`, quando existir); os materiais abaixo mantêm a licença própria.
 
 Os créditos do **pacote de exemplo embutido no app** (5 hinos de domínio público, Leipzig) ficam no repositório do app: <https://github.com/HyakoV3/biblioteca-musical/blob/main/docs/licencas-de-terceiros.md>.
 
 Os trechos abaixo vieram de `docs/licencas-de-terceiros.md` do app (histórico preservado em `fontes/`); o comando do gerador (`tools/gerar-exemplo.py`) ainda morava no app quando foram escritos.
+
+## Transcrições dos hinos: Enéias Ramos (Hinário 5, em MuseScore)
+
+- **O que é:** os arquivos `.mscx` de onde o conversor tira as notas e as letras e o gerador tira as partituras (SVG). Estão nos repositórios do autor no GitHub, um por tonalidade
+  (`eneiasramos/ccb-hinario-5-do` é o do hinário e das partituras em Dó; as partituras dos outros instrumentos vêm dos repositórios irmãos `ccb-hinario-5-re`, `-mib-2s`, `-fa`, `-sol`, `-la` e `-sib`, do mesmo autor). **Não entram no Git deste projeto.**
+- **Autoria:** Enéias Ramos (dono dos repositórios; as letras e músicas dos hinos têm autores próprios, que aparecem em cada hino).
+- **Licença:** **nenhuma**: os repositórios dizem "todos os direitos reservados".
+- **Autorização (registrada em 2026-11-26):** o Enéias Ramos **autorizou** a distribuição do hinário e das partituras gerados a partir das transcrições dele, como o app faz hoje (download pelo Release do repositório `HyakoV3/biblioteca-musical-pacotes`). A confirmação foi dada ao responsável do projeto; a **prova (a mensagem dele) fica fora do repositório**, guardada pelo responsável. **Este é o único lugar onde a autorização é registrada**: os outros documentos apontam para cá.
+- **Pendente (2026-12-01):** a autorização acima foi dada para o hinário e as partituras em geral; as partituras dos outros seis instrumentos (Ré, Mi♭, Fá, Sol, Lá e Si♭) saem de repositórios dele que a mensagem não nomeou. **Confirmar com ele que o consentimento vale para esses tons** (e guardar a confirmação fora do repositório) antes de qualquer lançamento aberto.
+- **O que a autorização NÃO cobre:** as letras e as músicas dos hinos têm autores e titulares próprios, e a edição do hinário também. Esses direitos **continuam sem registro**. Antes de qualquer publicação aberta (loja ou tag final), é preciso decidir se a autorização do transcritor basta ou se há titulares a consultar.
+- **No app:** Ajustes, "Créditos e licenças", com o nome, o link do perfil e o aviso de que os repositórios não trazem licença. O crédito reconhece a autoria e **não afirma** que há autorização.
 
 ## Pacote de hinos tradicionais (em preparação, não publicado): A Mighty Fortress (`fontes/tradicionais/mighty-fortress/`)
 
