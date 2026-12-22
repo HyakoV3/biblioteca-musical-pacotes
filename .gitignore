@@ -1,0 +1,6 @@
+saida/
+dist-sons/
+content/
+__pycache__/
+*.pyc
+.pytest_cache/
