@@ -43,6 +43,7 @@ tools/                          scripts que geram, montam e conferem (simulam po
   preparar-sons.py, baixar-sons-*, smplr.py, renderizar-banco.mjs, analisar-timbres.py, timbres/   pipeline de sons e timbres
   verificar-manifestos.py       confere os manifestos do app (forma e, com --rede, as releases)
   validar-hinario.py            confere se um hinario.json tem o formato que o app lê
+  conferir-fixture-do-app.py    a saída congelada do conversor é a mesma aqui e no app
   conferir-repositorio.py       fichas com SHA-256, content/ bloqueado, nenhum segredo, workflows seguros
   juntar-letras.py, verificar-compassos.py, aplicar.py, apoio_testes.py, test_*.py
 tests/fixtures/                 cópias dos manifestos do app e das fontes TypeScript que os testes de timbre leem (congeladas)
@@ -58,7 +59,7 @@ Passo a passo em [`docs/como-gerar-e-publicar.md`](docs/como-gerar-e-publicar.md
 
 ## CI
 
-`.github/workflows/ci.yml` roda a cada PR em runner hospedado (`ubuntu-24.04`, só leitura, sem segredos): `pytest tools`, `cargo fmt/clippy/test` do conversor, a geração do exemplo e dos tradicionais com a validação do formato (`tools/validar-hinario.py`), a forma dos manifestos do app e as regras de direitos e segredos. `manifestos.yml` (sob demanda e toda segunda) confere na rede, contra as releases, o tamanho e o SHA-256 que os manifestos do app declaram. Nenhum workflow publica ou altera release.
+`.github/workflows/ci.yml` roda a cada PR em runner hospedado (`ubuntu-24.04`, só leitura, sem segredos): `pytest tools`, `cargo fmt/clippy/test` do conversor, a geração do exemplo e dos tradicionais com a validação do formato (`tools/validar-hinario.py`), a igualdade da fixture do conversor com a cópia que o app lê (`tools/conferir-fixture-do-app.py`), a forma dos manifestos do app e as regras de direitos e segredos. `manifestos.yml` (sob demanda e toda segunda) confere na rede, contra as releases, o tamanho e o SHA-256 que os manifestos do app declaram. Nenhum workflow publica ou altera release.
 
 Testes locais: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m pytest tools` (precisa do `cargo`, na versão de `rust-toolchain.toml`). Os scripts de timbre leem e gravam o checkout do app: aponte `BIBLIOTECA_APP` (padrão: a pasta irmã `biblioteca-musical`).
 

@@ -66,6 +66,15 @@ jobs:
         with:
           workspaces: tools/mscx2json
       - run: python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet -r requirements.txt
+      - name: Fixture do contrato do app (só src-tauri/tests/fixtures)
+        uses: actions/checkout@v7
+        with:
+          repository: HyakoV3/biblioteca-musical
+          path: app
+          sparse-checkout: src-tauri/tests/fixtures
+          persist-credentials: false
+      - name: A saída congelada do conversor é a mesma nos dois repositórios (o app lê a cópia dele; o teste do conversor regenera a daqui)
+        run: python3 tools/conferir-fixture-do-app.py app/src-tauri/tests/fixtures/hinario-conversor.json
       - name: Gera o exemplo e o pacote tradicionais em pasta temporária e confere o formato que o app lê
         run: |
           py="$RUNNER_TEMP/venv/bin/python"
