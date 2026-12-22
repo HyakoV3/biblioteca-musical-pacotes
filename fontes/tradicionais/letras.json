@@ -1,0 +1,238 @@
+{
+ "_leia": "Gerado por tools/juntar-letras.py a partir de fontes/<pacote>/<hino>/letras.json (os fragmentos são a fonte de verdade: editar lá e regerar). O campo `ly` já traz a pasta do hino.",
+ "hinario": {
+  "id": "tradicionais",
+  "nome": "Hinos tradicionais"
+ },
+ "hinos": [
+  {
+   "numero": 1,
+   "titulo": "Stille Nacht, heilige Nacht",
+   "titulos": {
+    "pt": "Noite Feliz",
+    "en": "Silent Night",
+    "es": "Noche de paz"
+   },
+   "letrista": "Joseph Mohr (1818)",
+   "compositor": "Franz Xaver Gruber (1818)",
+   "ly": "silent-night/silent-night.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 60,
+   "estrofes": [
+    [
+     "Stil- _ le Nacht, Hei- li- ge Nacht!",
+     "Al- les schläft, ein- sam wacht",
+     "Nur das hei- li- ge El- tern- paar,",
+     "Das im Stal- le zu Beth- le- hem war,",
+     "Bei dem himm- li- schen Kind,",
+     "Bei dem _ himm- li- schen Kind."
+    ],
+    [
+     "Stil- _ le Nacht, Hei- li- ge Nacht,",
+     "Hir- ten erst kund ge- macht!",
+     "Durch der En- gel Hal- le- lu- ja",
+     "Tönt es lau- te von fer- ne und nah:",
+     "Christ, der Ret- ter, ist da!",
+     "Christ, der _ Ret- ter, ist da!"
+    ],
+    [
+     "Stil- _ le Nacht, Hei- li- ge Nacht!",
+     "Got- tes Sohn, o wie lacht",
+     "Lieb’ aus dei- nem gött- li- chen Mund,",
+     "Da uns schlä- get die ret- ten- de Stund’,",
+     "Christ, in dei- ner Ge- burt!",
+     "Christ, in _ dei- ner Ge- burt!"
+    ]
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Abide With Me",
+   "titulos": {
+    "pt": "Fica comigo",
+    "es": "Quédate conmigo"
+   },
+   "letrista": "Henry Francis Lyte (1847)",
+   "compositor": "William Henry Monk (1861)",
+   "ly": "abide-with-me/eventide.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 56,
+   "estrofes": [
+    [
+     "A- bide with me; fast falls the ev- en- tide;",
+     "The dark- ness deep- ens; Lord, with me a- bide;",
+     "When o- ther help- ers fail, and com- forts flee,",
+     "Help of the help- less, O a- bide with me."
+    ],
+    [
+     "Swift to its close ebbs out life's lit- tle day;",
+     "Earth's joys grow dim, its glor- ies pass a- way;",
+     "Change and de- cay in all a- round I see;",
+     "O Thou Who chan- gest not, a- bide with me."
+    ],
+    [
+     "I need Thy pres- ence ev- ery pass- ing hour;",
+     "What but Thy grace can foil the tempt- er's power?",
+     "Who, like Thy- self, my guide and stay can be?",
+     "Through cloud and sun- shine, Lord, a- bide with me."
+    ],
+    [
+     "I fear no foe, with Thee at hand to bless;",
+     "Ills have no weight, and tears no bit- ter- ness;",
+     "Where is death's sting? Where, grave, thy vic- to- ry?",
+     "I tri- umph still, if Thou a- bide with me."
+    ],
+    [
+     "Hold Thou Thy cross be- fore my clos- ing eyes;",
+     "Shine through the gloom and point me to the skies;",
+     "Heaven's morn- ing breaks, and earth's vain shad- ows flee;",
+     "In life, in death, O Lord, a- bide with me."
+    ]
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "O Come, All Ye Faithful",
+   "titulos": {
+    "pt": "Adeste Fideles",
+    "es": "Venid, fieles todos"
+   },
+   "letrista": "Frederick Oakeley (tradução de 1841, revista; do latim anônimo)",
+   "compositor": "John Francis Wade (música atribuída, c. 1743)",
+   "ly": "adeste-fideles/adeste_fideles.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 55,
+   "estrofes": [
+    [
+     "O come, all ye faith- ful,",
+     "Joy- ful and tri- umph- ant,",
+     "O come ye, O come ye to Beth- le- hem; _ _",
+     "Come and be- hold Him, Born the King of an- gels; _",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "Christ the Lord. _ _"
+    ],
+    [
+     "_ God of _ God, _",
+     "Light _ of _ Light, _",
+     "_ Lo! He ab- hors not the Vir- gin’s womb; _ _",
+     "Ve- ry _ God, Be- got- ten, not cre- a- ted; _",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "Christ the Lord. _ _"
+    ],
+    [
+     "_ Sing, choirs of an- gels,",
+     "Sing in ex- ul- ta- tion,",
+     "_ Sing, all ye ci- ti- zens of heav’n a- bove; _",
+     "Glo- ry to God, _ In _ the _ high- est; _",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "Christ the Lord. _ _"
+    ],
+    [
+     "_ Yea, Lord, we greet Thee,",
+     "Born this hap- py morn- ing;",
+     "_ Je- sus, to Thee be _ glo- ry giv’n; _ _",
+     "Word of the Fa- ther, Now in flesh ap- pear- ing; _",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "O come, let us a- dore Him,",
+     "Christ the Lord. _ _"
+    ],
+    [
+     "A- de- ste fi- de- les,",
+     "Lae- ti tri- um- phan- tes,",
+     "Ve- ni- te, ve- ni- te in Beth- le- hem; _ _",
+     "Na- tum vi- de- te Re- gem an- ge- lo- rum; _",
+     "Ve- ni- te a- do- re- mus,",
+     "Ve- ni- te a- do- re- mus,",
+     "Ve- ni- te a- do- re- mus,",
+     "Do- mi- num. _ _"
+    ]
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "A Mighty Fortress Is Our God",
+   "titulos": {
+    "pt": "Castelo Forte é Nosso Deus",
+    "es": "Castillo fuerte es nuestro Dios"
+   },
+   "letrista": "Martin Luther (1529); tradução inglesa de Frederic H. Hedge (1853)",
+   "compositor": "Martin Luther (melodia atribuída, c. 1529)",
+   "ly": "mighty-fortress/ein_feste_burg.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 112,
+   "estrofes": [
+    [
+     "A might- y for- _ tress is _ our God,",
+     "A bul- wark nev- er fail- _ _ ing;",
+     "Our help- er he, _ a- mid _ the flood",
+     "Of mor- tal ills pre- vail- _ _ ing.",
+     "For still our an- cient foe",
+     "Doth seek to work us woe;",
+     "His craft and power are great,",
+     "And, armed with cru- el hate,",
+     "On earth is not his e- _ _ qual."
+    ],
+    [
+     "Did we in our _ own strength _ con- fide,",
+     "Our striv- ing would be lo- _ _ sing;",
+     "Were not the right _ man on _ our side,",
+     "The man of God's own choos- _ _ ing.",
+     "Dost ask who that may be?",
+     "Christ Je- sus, it is he;",
+     "Lord Sa- ba- oth, his name,",
+     "From age to age the same,",
+     "And he must win the bat- _ _ tle."
+    ],
+    [
+     "And though this world, _ with dev- _ ils filled,",
+     "Should threat- en to un- do _ _ us;",
+     "We will not fear, _ for God _ hath willed",
+     "His truth to tri- umph through _ _ us.",
+     "The Prince of Dark- ness grim,",
+     "We trem- ble not for him;",
+     "His rage we can en- dure,",
+     "For lo! his doom is sure,",
+     "One lit- tle word shall fell _ _ him."
+    ],
+    [
+     "That word a- bove _ all earth- _ ly powers,",
+     "No thanks to them, a- bid- _ _ eth;",
+     "The spi- rit and _ the gifts _ are ours",
+     "Through Him who with us si- _ _ deth.",
+     "Let goods and kin- dred go,",
+     "This mor- tal life al- so;",
+     "The bo- dy they may kill:",
+     "God's truth a- bi- deth still,",
+     "His king- dom is for- ev- _ _ er."
+    ]
+   ]
+  }
+ ]
+}
