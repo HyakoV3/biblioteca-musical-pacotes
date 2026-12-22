@@ -67,3 +67,13 @@ Primeiro pacote novo de domínio público (I-72). Decisão do responsável (2026
 - **Edição datada conferida:** *Hymns Ancient and Modern ... with accompanying tunes*, ed. W. H. Monk, Novello, 1861, hino 14 (<https://archive.org/details/hymnsancientmode00unse>, folhas n39 e n40). Mesma harmonização e estrutura; soprano e contralto da 1ª linha nota a nota, o resto por ritmo, acidentes e contorno. O Open Hymnal cita a edição de 1869, que **não foi aberta**.
 - **Discrepância achada:** no tenor do 3º compasso da 3ª frase (compasso 11) o `.ly` do Mutopia escreve `c'4. c'8 c'4 bes`, e a edição de 1861 e o ABC do Open Hymnal trazem quatro semínimas; o ritmo pontuado já está no ABC do Cyber Hymnal embutido no próprio `.ly`, então a variante vem da fonte do Mutopia. O `.ly` não foi alterado; decisão pendente. As demais notas das 4 vozes coincidem com o ABC (início e altura).
 - **Risco B (aceito em 2026-12-22):** a harmonização não tem autor creditado nas fontes abertas (a dedicação do Mutopia cobre a digitação) e a comparação com a edição datada não foi feita nota a nota em todas as vozes. Ficha completa, com as escolhas editoriais (estrofes, tom, andamento, títulos "Fica comigo" e "Quédate conmigo" que são tradução descritiva do título, sem tradução da letra): `fontes/tradicionais/abide-with-me/ficha.md`.
+
+## Ferramentas de geração (não entram em nenhum pacote publicado)
+
+Estas ferramentas só geram o conteúdo; nada delas vai dentro dos arquivos dos pacotes, exceto o que está dito.
+
+- **MuseScore 4** (GPL-3.0): externo, instalado por quem gera; só lê `.mscx` e exporta MusicXML. Nenhum código dele está aqui.
+- **Verovio** (LGPL-3.0, pacote Python `verovio`, versão fixada em `requirements.txt`: 6.4.1): desenha o MusicXML em SVG. O desenho (SVG) é do conteúdo de entrada; a fonte **Leipzig** (SIL OFL 1.1, distribuída com o Verovio) é desligada do SVG e vive no app, que a embute com o crédito dele.
+- **`tools/mscx2json`** (código deste repositório, crate `mscx2json` 0.1.0, MIT): usa `roxmltree` (MIT ou Apache-2.0) e `serde_json` (MIT ou Apache-2.0). O código-fonte deste repositório ainda não tem um arquivo `LICENSE` próprio (a licença do código está para ser definida pelo responsável; o `Cargo.toml` declara MIT).
+- **numpy** e **pytest** (BSD-3-Clause e MIT): só nos testes e na análise de timbres.
+- **Bancos de som:** FluidR3_GM (MIT, Frank Wen) só como origem das medições de timbre do app; o pacote de sons publicado vem do **GeneralUser GS** (licença em [`LICENSE-GeneralUser-GS.txt`](../LICENSE-GeneralUser-GS.txt)).
