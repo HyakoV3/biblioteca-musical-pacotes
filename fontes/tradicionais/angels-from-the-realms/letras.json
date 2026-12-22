@@ -1,0 +1,69 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final junta os fragmentos de fontes/tradicionais/*/ no letras.json único. Cada marca é uma nota do soprano com sílaba ('sil-' continua a palavra). Procedência e riscos: ficha.md desta pasta.",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 10,
+      "titulo": "Angels, From the Realms of Glory",
+      "titulos": {
+        "pt": "Anjos, das regiões de glória",
+        "es": "Ángeles, de los reinos de gloria"
+      },
+      "letrista": "James Montgomery (1816)",
+      "compositor": "Henry Thomas Smart (1867)",
+      "ly": "regent_square.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 117,
+      "estrofes": [
+        [
+          "An- gels from the realms of glo- ry,",
+          "Wing your flight o'er all the earth;",
+          "Ye who sang cre- a- tion's stor- y",
+          "Now pro- claim Mes- _ si- ah's birth.",
+          "Come and wor- ship, come and wor- ship,",
+          "Wor- ship Christ, the new- born King."
+        ],
+        [
+          "Shep- herds, in the field a- bid- ing,",
+          "Watch- ing o'er your flocks by night,",
+          "God with us is now re- sid- ing;",
+          "Yon- der shines the _ in- fant light:",
+          "Come and wor- ship, come and wor- ship,",
+          "Wor- ship Christ, the new- born King."
+        ],
+        [
+          "Sa- ges, leave your con- tem- pla- tions,",
+          "Bright- er vi- sions beam a- far;",
+          "Seek the great De- sire of na- tions;",
+          "Ye have seen His _ na- tal star.",
+          "Come and wor- ship, come and wor- ship,",
+          "Wor- ship Christ, the new- born King."
+        ],
+        [
+          "Saints, be- fore the al- tar bend- ing,",
+          "Watch- ing long in hope and fear;",
+          "Sud- den- ly the Lord, de- scend- ing,",
+          "In His tem- ple _ shall ap- pear.",
+          "Come and wor- ship, come and wor- ship,",
+          "Wor- ship Christ, the new- born King."
+        ],
+        [
+          "Sin- ners, wrung with true re- pen- tance,",
+          "Doomed for guilt to end- less pains,",
+          "Jus- tice now re- vokes the sen- tence,",
+          "Mer- cy calls you; _ break your chains.",
+          "Come and wor- ship, come and wor- ship,",
+          "Wor- ship Christ, the new- born King."
+        ]
+      ]
+    }
+  ]
+}

@@ -451,6 +451,168 @@
      "The Babe, _ the Son _ of Ma- ry!"
     ]
    ]
+  },
+  {
+   "numero": 9,
+   "titulo": "It Came Upon the Midnight Clear",
+   "titulos": {
+    "pt": "Veio sobre a clara meia-noite",
+    "es": "Vino en la clara medianoche"
+   },
+   "letrista": "Edmund Hamilton Sears (1849)",
+   "compositor": "Richard Storrs Willis (1850)",
+   "ly": "it-came-upon/carol.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 85,
+   "estrofes": [
+    [
+     "It came up- on _ the mid- night clear,",
+     "That glor- _ ious song _ of old,",
+     "From an- gels bend- _ ing near the earth,",
+     "To touch their harps _ of gold;",
+     "\"Peace on the earth, _ good will _ to men,",
+     "From Heav- en's all gra- _ cious King.\"",
+     "The world in so- _ lemn still- ness lay,",
+     "To hear the an- _ gels sing."
+    ],
+    [
+     "Still through the clo- _ ven skies they come",
+     "With peace- _ ful wings _ un- furled,",
+     "And still their hea- ven- ly mu- sic floats",
+     "O'er all the wea- _ ry world;",
+     "A- bove its sad _ and low- _ ly plains,",
+     "They bend _ on hov- _ 'ring wing,",
+     "And ev- er ov- er its Ba- bel sounds",
+     "The bless- ed an- _ gels sing."
+    ],
+    [
+     "Yet with the woes _ of sin and strife",
+     "The world _ has suf- _ fered long;",
+     "Be- neath the an- _ gel strain have rolled",
+     "Two thou- sand years _ of wrong;",
+     "And man, at war _ with man, _ hears not",
+     "The love‐ _ song which _ they bring;",
+     "O hush the noise, _ ye men of strife",
+     "And hear the an- _ gels sing."
+    ],
+    [
+     "And ye, be- neath _ life's crush- ing load,",
+     "Whose forms _ are bend- _ ing low,",
+     "Who toil a- long _ the climb- ing way",
+     "With pain- ful steps _ and slow,",
+     "Look now! for glad _ and gold- _ en hours",
+     "Come swift- _ ly on _ the wing.",
+     "O rest be- side _ the wear- y road,",
+     "And hear the an- _ gels sing!"
+    ],
+    [
+     "For lo! the days _ are has- t'ning on,",
+     "By pro- _ phet‐ bards _ fore- told,",
+     "When with the ev- _ er circ- ling years",
+     "Comes round the age _ of gold;",
+     "When peace shall ov- _ er all _ the earth",
+     "Its an- _ cient splen- _ dors fling,",
+     "And the whole world _ send back the song",
+     "Which now the an- _ gels sing."
+    ]
+   ]
+  },
+  {
+   "numero": 10,
+   "titulo": "Angels, From the Realms of Glory",
+   "titulos": {
+    "pt": "Anjos, das regiões de glória",
+    "es": "Ángeles, de los reinos de gloria"
+   },
+   "letrista": "James Montgomery (1816)",
+   "compositor": "Henry Thomas Smart (1867)",
+   "ly": "angels-from-the-realms/regent_square.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 117,
+   "estrofes": [
+    [
+     "An- gels from the realms of glo- ry,",
+     "Wing your flight o'er all the earth;",
+     "Ye who sang cre- a- tion's stor- y",
+     "Now pro- claim Mes- _ si- ah's birth.",
+     "Come and wor- ship, come and wor- ship,",
+     "Wor- ship Christ, the new- born King."
+    ],
+    [
+     "Shep- herds, in the field a- bid- ing,",
+     "Watch- ing o'er your flocks by night,",
+     "God with us is now re- sid- ing;",
+     "Yon- der shines the _ in- fant light:",
+     "Come and wor- ship, come and wor- ship,",
+     "Wor- ship Christ, the new- born King."
+    ],
+    [
+     "Sa- ges, leave your con- tem- pla- tions,",
+     "Bright- er vi- sions beam a- far;",
+     "Seek the great De- sire of na- tions;",
+     "Ye have seen His _ na- tal star.",
+     "Come and wor- ship, come and wor- ship,",
+     "Wor- ship Christ, the new- born King."
+    ],
+    [
+     "Saints, be- fore the al- tar bend- ing,",
+     "Watch- ing long in hope and fear;",
+     "Sud- den- ly the Lord, de- scend- ing,",
+     "In His tem- ple _ shall ap- pear.",
+     "Come and wor- ship, come and wor- ship,",
+     "Wor- ship Christ, the new- born King."
+    ],
+    [
+     "Sin- ners, wrung with true re- pen- tance,",
+     "Doomed for guilt to end- less pains,",
+     "Jus- tice now re- vokes the sen- tence,",
+     "Mer- cy calls you; _ break your chains.",
+     "Come and wor- ship, come and wor- ship,",
+     "Wor- ship Christ, the new- born King."
+    ]
+   ]
+  },
+  {
+   "numero": 11,
+   "titulo": "Away in a Manger",
+   "titulos": {
+    "pt": "Longe, num estábulo",
+    "es": "Lejos en un pesebre"
+   },
+   "letrista": "Anônimo (1885)",
+   "compositor": "James Ramsey Murray (1887)",
+   "ly": "away-in-a-manger/mueller.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 115,
+   "estrofes": [
+    [
+     "A- way in a man- ger, no crib for a bed,",
+     "The lit- tle Lord Je- sus laid down His sweet head.",
+     "The stars in the sky _ looked down where He lay,",
+     "The lit- tle Lord Je- sus, a- sleep on the hay."
+    ],
+    [
+     "The cat- tle are low- ing, the Ba- by a- wakes,",
+     "But lit- tle Lord Je- sus, no cry- ing He makes.",
+     "I love Thee, Lord Je- sus, look down from the sky,",
+     "And stay by my side Un- til morn- ing is nigh."
+    ]
+   ]
   }
  ]
 }
