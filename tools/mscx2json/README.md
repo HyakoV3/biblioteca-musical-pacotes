@@ -1,7 +1,7 @@
 # mscx2json
 
 Converte partituras do MuseScore em XML (`.mscx`) para o `hinario.json` do app
-(ver [`docs/FORMATO.md`](../../docs/FORMATO.md)).
+(ver [`docs/FORMATO.md`](https://github.com/HyakoV3/biblioteca-musical/blob/main/docs/FORMATO.md)).
 
 ```bash
 cd tools/mscx2json
@@ -23,7 +23,7 @@ cargo run --release -- --correcoes correcoes.json --id meu-hinario --nome "Meu h
 - **Letra:** lida da primeira pauta que tiver `<Lyrics>`. Cada estrofe (`<no>`) vira uma
   sequência de linhas, estrofes separadas por linha vazia e a primeira linha numerada ("1. ..."). A linha acompanha o
   **verso**: quebra na respiração (`<Breath>`) em que a próxima palavra começa em **maiúscula** (a continuação do verso vem em
-  minúscula), com as ressalvas descritas em [`docs/FORMATO.md`](../../docs/FORMATO.md) ("Como o conversor decide as quebras de
+  minúscula), com as ressalvas descritas em [`docs/FORMATO.md`](https://github.com/HyakoV3/biblioteca-musical/blob/main/docs/FORMATO.md) ("Como o conversor decide as quebras de
   linha"). Num hino com final, o coro (o texto do trecho final, que o autor costuma escrever sob a estrofe 1) vai para a **última
   estrofe**.
 - **Letra: o que o conversor faz com as sílabas.** Lê a sílaba inteira, inclusive formatação interna. A **elisão**
@@ -44,7 +44,7 @@ cargo run --release -- --correcoes correcoes.json --id meu-hinario --nome "Meu h
 - **Letra: o que só se conserta com o arquivo de correções.** O conversor une as sílabas só onde o arquivo marca início, meio e
   fim da palavra. Partitura que não marca ("Pa" e "ra," saem separados), letra trocada, ou dois versos colados sem respiração
   produzem isso na letra. Para esses casos, `--correcoes arquivo.json` aplica trocas **explícitas** do responsável (juntar,
-  separar, trocar, quebrar antes de), cada uma com um aviso; ver [`docs/correcoes-da-letra.md`](../../docs/correcoes-da-letra.md).
+  separar, trocar, quebrar antes de), cada uma com um aviso; ver [`docs/correcoes-da-letra.md` deste repositório](../../docs/correcoes-da-letra.md).
 - **Título e autoria:** o título vem do texto de moldura com estilo `Title` (se não houver, do metadado
   `workTitle`, e por último "Hino N"). A autoria junta os textos com estilo `Lyricist` e `Composer`
   (letrista primeiro, sem repetir). Hinos sem esses textos ficam sem `autoria`.
