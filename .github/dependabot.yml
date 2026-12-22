@@ -1,0 +1,27 @@
+# Atualizações mensais, agrupadas (menores e patches) em uma PR por ecossistema; as majors ficam a cargo de quem mantém.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: /tools/mscx2json
+    schedule:
+      interval: monthly
+    groups:
+      tudo:
+        patterns: ["*"]
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      tudo:
+        patterns: ["*"]
+        update-types: [minor, patch]
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      tudo:
+        patterns: ["*"]
+        update-types: [minor, patch]
