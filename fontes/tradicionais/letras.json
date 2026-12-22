@@ -233,6 +233,224 @@
      "His king- dom is for- ev- _ _ er."
     ]
    ]
+  },
+  {
+   "numero": 5,
+   "titulo": "The First Noel",
+   "titulos": {
+    "pt": "O primeiro Natal",
+    "es": "El primer Noel"
+   },
+   "letrista": "Tradicional inglês (autor desconhecido)",
+   "compositor": "Tradicional inglês (melodia anônima; harmonização anônima de 1911)",
+   "ly": "first-noel/first_noel.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 107,
+   "estrofes": [
+    [
+     "The _ first _ Now- _ ell the _ An- gel did say,",
+     "Was to cer- tain poor shep- herds in fields as they lay;",
+     "In _ fields _ where _ they lay _ keep- ing their sheep,",
+     "On a cold win- ter's night _ that was _ so deep.",
+     "Now- _ ell, _ Now- _ ell,",
+     "Now- _ ell, Now- ell, _",
+     "Born is the King _ of Is- _ ra- el."
+    ],
+    [
+     "They _ look- _ ed _ up and _ saw _ a star,",
+     "Shin- ing in _ the east, _ be- yond _ them far;",
+     "And _ to _ the _ earth it _ gave _ great light,",
+     "And _ so it con- tin- ued both day _ and night.",
+     "Now- _ ell, _ Now- _ ell,",
+     "Now- _ ell, Now- ell, _",
+     "Born is the King _ of Is- _ ra- el."
+    ],
+    [
+     "And _ by _ the _ light of _ that _ same star",
+     "Three _ wise _ men came _ from coun- _ try far;",
+     "To _ seek _ for a King was _ their _ in- tent,",
+     "And to fol- low the star _ wher- ev- er it went.",
+     "Now- _ ell, _ Now- _ ell,",
+     "Now- _ ell, Now- ell, _",
+     "Born is the King _ of Is- _ ra- el."
+    ],
+    [
+     "This _ star _ drew _ nigh to _ the _ north- west,",
+     "O'er _ Beth- _ le- hem _ it took _ its rest;",
+     "And _ there _ it _ did both _ stop _ and stay,",
+     "Right _ o- ver the place _ where Je- _ sus lay.",
+     "Now- _ ell, _ Now- _ ell,",
+     "Now- _ ell, Now- ell, _",
+     "Born is the King _ of Is- _ ra- el."
+    ]
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "O Little Town of Bethlehem",
+   "titulos": {
+    "pt": "Ó pequena cidade de Belém",
+    "es": "Oh pequeña ciudad de Belén"
+   },
+   "letrista": "Phillips Brooks (1868)",
+   "compositor": "Lewis H. Redner (1868)",
+   "ly": "o-little-town/st_louis.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 110,
+   "estrofes": [
+    [
+     "O lit- tle town of Beth- le- hem,",
+     "How still we _ see thee lie;",
+     "A- bove thy deep and dream- less sleep",
+     "The si- lent _ stars go by:",
+     "Yet in thy dark streets shin- eth",
+     "The ev- er- last- ing Light;",
+     "The hopes and fears of all the years",
+     "Are met in thee to- night."
+    ],
+    [
+     "For Christ is born of Ma- _ ry;",
+     "And ga- thered _ all a- bove,",
+     "While mor- tals sleep, the an- gels keep",
+     "Their watch of _ won- d'ring love.",
+     "O morn- ing stars, to- ge- ther",
+     "Pro- claim the ho- ly birth;",
+     "And prais- es sing to God the King,",
+     "And peace to men on earth."
+    ],
+    [
+     "How si- lent- ly, how si- lent- ly,",
+     "The won- drous _ gift is given;",
+     "So God im- parts to hu- man hearts",
+     "The bless- ings _ of His heaven.",
+     "No ear may hear His com- ing,",
+     "But in this world of sin,",
+     "Where meek souls will re- ceive Him still,",
+     "The dear Christ en- ters in."
+    ],
+    [
+     "O ho- ly Child of Beth- le- hem,",
+     "Des- cend to _ us, we pray;",
+     "Cast out our sin, and en- ter in,",
+     "Be born in _ us to- day.",
+     "We hear the Christ- mas an- gels",
+     "The great glad tid- ings tell;",
+     "O come to us, a- bide with us,",
+     "Our Lord Em- man- u- el."
+    ]
+   ]
+  },
+  {
+   "numero": 7,
+   "titulo": "O Come, O Come, Emmanuel",
+   "titulos": {
+    "pt": "Ó vem, Emanuel",
+    "es": "Ven, oh ven, Emmanuel"
+   },
+   "letrista": "John Mason Neale (tradução de 1851, rev. 1861; do latim anônimo)",
+   "compositor": "Cantochão francês (séc. XV); harmonização da edição de 1917",
+   "ly": "veni-emmanuel/veni-emmanuel.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 112,
+   "estrofes": [
+    [
+     "O come, O come, Em- man- _ _ u- el,",
+     "And ran- som cap- tive Is- _ _ ra- el,",
+     "That mourns in lone- ly ex- _ ile here",
+     "Un- til the Son of God _ _ ap- pear.",
+     "Re- joice! Re- joice! Em- man- _ _ u- el",
+     "Shall come to thee, O Is- _ _ ra- el!"
+    ],
+    [
+     "O come, Thou Rod of Jes- _ _ se, free",
+     "Thine own from Sa- tan's ty- _ _ ran- ny;",
+     "From depths of hell Thy peo- _ ple save",
+     "And give them vic- t'ry o'er _ _ the grave.",
+     "Re- joice! Re- joice! Em- man- _ _ u- el",
+     "Shall come to thee, O Is- _ _ ra- el!"
+    ],
+    [
+     "O come, Thou Day- Spring, come _ _ and cheer",
+     "Our spi- rits by Thine Ad- _ _ vent here;",
+     "And drive a- way the shades _ of night,",
+     "And pierce the clouds and bring _ _ us light!",
+     "Re- joice! Re- joice! Em- man- _ _ u- el",
+     "Shall come to thee, O Is- _ _ ra- el!"
+    ],
+    [
+     "O come, Thou Key of Da- _ _ vid, come,",
+     "And o- pen wide our hea- _ _ v'nly home;",
+     "Make safe the way that leads _ on high,",
+     "And close the path to mi- _ _ ser- y.",
+     "Re- joice! Re- joice! Em- man- _ _ u- el",
+     "Shall come to thee, O Is- _ _ ra- el!"
+    ]
+   ]
+  },
+  {
+   "numero": 8,
+   "titulo": "What Child Is This?",
+   "titulos": {
+    "pt": "Que criança é esta?",
+    "es": "¿Qué niño es éste?"
+   },
+   "letrista": "William Chatterton Dix (1865)",
+   "compositor": "Melodia tradicional inglesa \"Greensleeves\" (séc. XVI)",
+   "ly": "what-child-is-this/greensleeves.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 70,
+   "estrofes": [
+    [
+     "What Child is this _ Who, laid to rest _",
+     "On Ma- ry's lap _ is sleep- ing?",
+     "Whom An- gels greet _ with an- thems sweet, _",
+     "While shep- _ herds watch _ are keep- ing?",
+     "This, this _ is Christ the King, _",
+     "Whom shep- herds guard _ and An- gels sing;",
+     "Haste, haste, _ to bring Him laud,",
+     "The Babe, _ the Son _ of Ma- ry!"
+    ],
+    [
+     "Why lies He in _ such mean es- tate, _",
+     "Where ox and ass _ are feed- ing?",
+     "Good Christ- ian, fear, _ for sin- ners here _",
+     "The si- _ lent Word _ is plead- ing:",
+     "Nails, spear _ shall pierce Him through, _",
+     "The Cross be borne _ for me, for you:",
+     "Hail, hail _ the Word made Flesh,",
+     "The Babe, _ the Son _ of Ma- ry!"
+    ],
+    [
+     "So bring Him in- _ cense, gold and myrrh, _",
+     "Come pea- sant, king _ to own Him:",
+     "The King of kings _ sal- va- tion brings, _",
+     "Let lov- _ ing hearts _ en- throne Him.",
+     "Raise, raise _ the song on high, _",
+     "The Vir- gin sings _ her lul- la- by:",
+     "Joy, joy _ for Christ is born,",
+     "The Babe, _ the Son _ of Ma- ry!"
+    ]
+   ]
   }
  ]
 }
