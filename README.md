@@ -33,7 +33,7 @@ LICENSE-GeneralUser-GS.txt      licença do banco de sons
 requirements.txt                pytest, numpy e verovio (versão fixada) para os scripts e os testes
 rust-toolchain.toml             a versão do Rust do conversor e do CI
 fontes/<pacote>/<hino>/         fontes de domínio público com ficha de prova (fontes/tradicionais; fontes/exemplo é o pacote embutido no app; ver fontes/README.md)
-docs/                           pacote-do-hinario.md, pacote-de-partituras.md, pacote-de-sons.md, pacote-de-exemplo.md, correcoes-da-letra.md,
+docs/                           dominio-publico/ e ideia-dominio-publico.md (pesquisa das fontes), pacote-do-hinario.md, pacote-de-partituras.md, pacote-de-sons.md, pacote-de-exemplo.md, correcoes-da-letra.md,
                                 como-gerar-e-publicar.md (passo a passo) e licencas-de-terceiros.md
 tools/                          scripts que geram, montam e conferem (simulam por padrão: só gravam com --aplicar)
   gerar-exemplo.py, exemplo/    gerador de pacotes de hinos de domínio público (.ly + letras.json -> hinario.json e SVG)
