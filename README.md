@@ -28,26 +28,43 @@ O release `indice` (`indice.json`, lido pelo app uma vez por dia) junta os três
 ## Estrutura do repositório
 
 ```
-README.md                       este arquivo (pacotes publicados e estrutura)
+README.md                       este arquivo
 LICENSE-GeneralUser-GS.txt      licença do banco de sons
-fontes/<pacote>/<hino>/         fontes de domínio público com ficha de prova (hoje: fontes/tradicionais; ver fontes/README.md)
-docs/                           pacote-do-hinario.md, pacote-de-partituras.md, pacote-de-sons.md e licencas-de-terceiros.md
-tools/                          scripts que montam e conferem (dry-run por padrão: só gravam com --aplicar)
-  montar-pacote.py              monta o zip reproduzível das partituras de um tom
-  montar-manifesto-*.py         escrevem o manifesto de cada pacote (saida/); o app o recebe à mão
-  montar-indice.py              monta o indice.json a partir dos manifestos do app (--lib)
-  juntar-letras.py              junta os fragmentos de letras.json de um pacote de fontes
-  aplicar.py, apoio_testes.py   apoio dos scripts e dos testes
-tests/fixtures/lib/             cópias dos manifestos do app, usadas pelos testes
-saida/, dist-sons/, content/    gerados ou locais, ignorados pelo Git
+requirements.txt                pytest, numpy e verovio (versão fixada) para os scripts e os testes
+rust-toolchain.toml             a versão do Rust do conversor e do CI
+fontes/<pacote>/<hino>/         fontes de domínio público com ficha de prova (fontes/tradicionais; fontes/exemplo é o pacote embutido no app; ver fontes/README.md)
+docs/                           pacote-do-hinario.md, pacote-de-partituras.md, pacote-de-sons.md, pacote-de-exemplo.md, correcoes-da-letra.md,
+                                como-gerar-e-publicar.md (passo a passo) e licencas-de-terceiros.md
+tools/                          scripts que geram, montam e conferem (simulam por padrão: só gravam com --aplicar)
+  gerar-exemplo.py, exemplo/    gerador de pacotes de hinos de domínio público (.ly + letras.json -> hinario.json e SVG)
+  gerar-partituras.py, partituras/   MusicXML -> SVG (Verovio), um por hino e por orientação
+  mscx2json/                    conversor MuseScore -> hinario.json (Rust; compila no CI)
+  montar-pacote.py, montar-manifesto-*.py, montar-indice.py   zip reproduzível, manifestos e índice
+  preparar-sons.py, baixar-sons-*, smplr.py, renderizar-banco.mjs, analisar-timbres.py, timbres/   pipeline de sons e timbres
+  verificar-manifestos.py       confere os manifestos do app (forma e, com --rede, as releases)
+  validar-hinario.py            confere se um hinario.json tem o formato que o app lê
+  conferir-repositorio.py       fichas com SHA-256, content/ bloqueado, nenhum segredo, workflows seguros
+  juntar-letras.py, verificar-compassos.py, aplicar.py, apoio_testes.py, test_*.py
+tests/fixtures/                 cópias dos manifestos do app e das fontes TypeScript que os testes de timbre leem (congeladas)
+.github/workflows/              ci.yml (a cada PR), manifestos.yml (sob demanda e semanal) e a revisão automática
+saida/, dist-sons/, sons-fonte/, content/   gerados ou locais, ignorados pelo Git
 ```
 
-`content/` guarda letras e partituras de **terceiros** usadas só na geração local: nunca é versionado (este repositório é público). Testes: `python3 -m pytest tools`.
+`content/` guarda letras e partituras de **terceiros** usadas só na geração local (o pipeline de pós-edição do hinário): nunca é versionado (este repositório é público; o `conferir-repositorio.py` e o CI recusam qualquer arquivo ali).
 
-Ainda moram no repositório do app e virão para cá (I-72): `gerar-partituras.py`, `gerar-exemplo.py` (gerador dos pacotes de `fontes/`), `mscx2json`, `preparar-sons.py` e o pipeline de timbres.
+## Como gerar e publicar
+
+Passo a passo em [`docs/como-gerar-e-publicar.md`](docs/como-gerar-e-publicar.md). Em resumo: gere em pasta temporária, confira o formato, monte o zip e o manifesto (tudo simulado até `--aplicar`), publique o release **à mão** com nome novo (`<tipo>-<sha8>`), copie o manifesto para o app e confira com `tools/verificar-manifestos.py --rede`.
+
+## CI
+
+`.github/workflows/ci.yml` roda a cada PR em runner hospedado (`ubuntu-24.04`, só leitura, sem segredos): `pytest tools`, `cargo fmt/clippy/test` do conversor, a geração do exemplo e dos tradicionais com a validação do formato (`tools/validar-hinario.py`), a forma dos manifestos do app e as regras de direitos e segredos. `manifestos.yml` (sob demanda e toda segunda) confere na rede, contra as releases, o tamanho e o SHA-256 que os manifestos do app declaram. Nenhum workflow publica ou altera release.
+
+Testes locais: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m pytest tools` (precisa do `cargo`, na versão de `rust-toolchain.toml`). Os scripts de timbre leem e gravam o checkout do app: aponte `BIBLIOTECA_APP` (padrão: a pasta irmã `biblioteca-musical`).
 
 ### Regras
 
 - **Nunca** alterar nem apagar os assets de um release já publicado: versões antigas do app ainda os baixam. Conteúdo novo sai com nome novo (`<tipo>-<sha8>`).
 - Só entra aqui o que for de domínio público com ficha ou o que não tem texto de terceiros. Sem chaves nem segredos.
-- Os manifestos do app (`src/lib/*/manifesto.json`) são atualizados à mão, depois de publicar o release; o app os confere com `tools/verificar-manifestos.py`.
+- Os manifestos do app (`src/lib/*/manifesto.json`) são atualizados à mão, depois de publicar o release; o app os confere com `tools/verificar-manifestos.py` (cópia aqui).
+- Scripts que gravam simulam por padrão e só gravam com `--aplicar` (ou `--apply`).

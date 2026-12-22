@@ -1,0 +1,29 @@
+name: manifestos
+
+# Confere, na rede, que cada arquivo que os manifestos do app apontam existe nas releases com o tamanho e o SHA-256 declarados.
+# Só LÊ (baixa os assets públicos; não cria nem altera release). Roda sob demanda e uma vez por semana, não a cada PR (baixa ~150 MB).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  releases:
+    name: Manifestos do app x releases
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Manifestos do app (repositório público, só src/lib)
+        uses: actions/checkout@v7
+        with:
+          repository: HyakoV3/biblioteca-musical
+          path: app
+          sparse-checkout: src/lib
+          persist-credentials: false
+      - run: python3 tools/verificar-manifestos.py --lib app/src/lib --rede
