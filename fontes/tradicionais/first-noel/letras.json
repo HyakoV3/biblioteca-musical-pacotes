@@ -1,0 +1,65 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 5,
+      "titulo": "The First Noel",
+      "titulos": {
+        "pt": "O primeiro Natal",
+        "es": "El primer Noel"
+      },
+      "letrista": "Tradicional inglês (autor desconhecido)",
+      "compositor": "Tradicional inglês (melodia anônima; harmonização anônima de 1911)",
+      "ly": "first_noel.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 107,
+      "estrofes": [
+        [
+          "The _ first _ Now- _ ell the _ An- gel did say,",
+          "Was to cer- tain poor shep- herds in fields as they lay;",
+          "In _ fields _ where _ they lay _ keep- ing their sheep,",
+          "On a cold win- ter's night _ that was _ so deep.",
+          "Now- _ ell, _ Now- _ ell,",
+          "Now- _ ell, Now- ell, _",
+          "Born is the King _ of Is- _ ra- el."
+        ],
+        [
+          "They _ look- _ ed _ up and _ saw _ a star,",
+          "Shin- ing in _ the east, _ be- yond _ them far;",
+          "And _ to _ the _ earth it _ gave _ great light,",
+          "And _ so it con- tin- ued both day _ and night.",
+          "Now- _ ell, _ Now- _ ell,",
+          "Now- _ ell, Now- ell, _",
+          "Born is the King _ of Is- _ ra- el."
+        ],
+        [
+          "And _ by _ the _ light of _ that _ same star",
+          "Three _ wise _ men came _ from coun- _ try far;",
+          "To _ seek _ for a King was _ their _ in- tent,",
+          "And to fol- low the star _ wher- ev- er it went.",
+          "Now- _ ell, _ Now- _ ell,",
+          "Now- _ ell, Now- ell, _",
+          "Born is the King _ of Is- _ ra- el."
+        ],
+        [
+          "This _ star _ drew _ nigh to _ the _ north- west,",
+          "O'er _ Beth- _ le- hem _ it took _ its rest;",
+          "And _ there _ it _ did both _ stop _ and stay,",
+          "Right _ o- ver the place _ where Je- _ sus lay.",
+          "Now- _ ell, _ Now- _ ell,",
+          "Now- _ ell, Now- ell, _",
+          "Born is the King _ of Is- _ ra- el."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 7,
+      "titulo": "O Come, O Come, Emmanuel",
+      "titulos": {
+        "pt": "Ó vem, Emanuel",
+        "es": "Ven, oh ven, Emmanuel"
+      },
+      "letrista": "John Mason Neale (tradução de 1851, rev. 1861; do latim anônimo)",
+      "compositor": "Cantochão francês (séc. XV); harmonização da edição de 1917",
+      "ly": "veni-emmanuel.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 112,
+      "estrofes": [
+        [
+          "O come, O come, Em- man- _ _ u- el,",
+          "And ran- som cap- tive Is- _ _ ra- el,",
+          "That mourns in lone- ly ex- _ ile here",
+          "Un- til the Son of God _ _ ap- pear.",
+          "Re- joice! Re- joice! Em- man- _ _ u- el",
+          "Shall come to thee, O Is- _ _ ra- el!"
+        ],
+        [
+          "O come, Thou Rod of Jes- _ _ se, free",
+          "Thine own from Sa- tan's ty- _ _ ran- ny;",
+          "From depths of hell Thy peo- _ ple save",
+          "And give them vic- t'ry o'er _ _ the grave.",
+          "Re- joice! Re- joice! Em- man- _ _ u- el",
+          "Shall come to thee, O Is- _ _ ra- el!"
+        ],
+        [
+          "O come, Thou Day- Spring, come _ _ and cheer",
+          "Our spi- rits by Thine Ad- _ _ vent here;",
+          "And drive a- way the shades _ of night,",
+          "And pierce the clouds and bring _ _ us light!",
+          "Re- joice! Re- joice! Em- man- _ _ u- el",
+          "Shall come to thee, O Is- _ _ ra- el!"
+        ],
+        [
+          "O come, Thou Key of Da- _ _ vid, come,",
+          "And o- pen wide our hea- _ _ v'nly home;",
+          "Make safe the way that leads _ on high,",
+          "And close the path to mi- _ _ ser- y.",
+          "Re- joice! Re- joice! Em- man- _ _ u- el",
+          "Shall come to thee, O Is- _ _ ra- el!"
+        ]
+      ]
+    }
+  ]
+}

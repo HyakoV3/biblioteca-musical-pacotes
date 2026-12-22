@@ -1,0 +1,69 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 6,
+      "titulo": "O Little Town of Bethlehem",
+      "titulos": {
+        "pt": "Ó pequena cidade de Belém",
+        "es": "Oh pequeña ciudad de Belén"
+      },
+      "letrista": "Phillips Brooks (1868)",
+      "compositor": "Lewis H. Redner (1868)",
+      "ly": "st_louis.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 110,
+      "estrofes": [
+        [
+          "O lit- tle town of Beth- le- hem,",
+          "How still we _ see thee lie;",
+          "A- bove thy deep and dream- less sleep",
+          "The si- lent _ stars go by:",
+          "Yet in thy dark streets shin- eth",
+          "The ev- er- last- ing Light;",
+          "The hopes and fears of all the years",
+          "Are met in thee to- night."
+        ],
+        [
+          "For Christ is born of Ma- _ ry;",
+          "And ga- thered _ all a- bove,",
+          "While mor- tals sleep, the an- gels keep",
+          "Their watch of _ won- d'ring love.",
+          "O morn- ing stars, to- ge- ther",
+          "Pro- claim the ho- ly birth;",
+          "And prais- es sing to God the King,",
+          "And peace to men on earth."
+        ],
+        [
+          "How si- lent- ly, how si- lent- ly,",
+          "The won- drous _ gift is given;",
+          "So God im- parts to hu- man hearts",
+          "The bless- ings _ of His heaven.",
+          "No ear may hear His com- ing,",
+          "But in this world of sin,",
+          "Where meek souls will re- ceive Him still,",
+          "The dear Christ en- ters in."
+        ],
+        [
+          "O ho- ly Child of Beth- le- hem,",
+          "Des- cend to _ us, we pray;",
+          "Cast out our sin, and en- ter in,",
+          "Be born in _ us to- day.",
+          "We hear the Christ- mas an- gels",
+          "The great glad tid- ings tell;",
+          "O come to us, a- bide with us,",
+          "Our Lord Em- man- u- el."
+        ]
+      ]
+    }
+  ]
+}
