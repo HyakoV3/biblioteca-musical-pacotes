@@ -74,3 +74,36 @@ def test_falha_de_rede_vira_erro_do_pacote(lib):
 
     erros = V.conferir_rede(lib, sem_rede)
     assert erros and all("não foi possível baixar" in e for e in erros)
+
+
+# ---- pacotes extras no indice.json (`--indice`) ----
+def _indice(tmp_path, itens):
+    mod = carregar_script("montar_indice", AQUI / "montar-indice.py")
+    arq = tmp_path / "indice.json"
+    arq.write_text(json.dumps(mod.montar(None, LIB, (itens, "1.3.3"))), encoding="utf-8")
+    return arq
+
+
+def test_indice_com_pacote_extra_passa_e_sem_o_campo_tambem(tmp_path):
+    item = json.loads((AQUI.parent / "tests" / "fixtures" / "natal.item.json").read_text(encoding="utf-8"))
+    assert V.main(["--lib", str(LIB), "--indice", str(_indice(tmp_path, (item,)))]) == 0
+    assert V.main(["--lib", str(LIB), "--indice", str(_indice(tmp_path, ()))]) == 0
+
+
+def test_indice_com_pacote_extra_quebrado_e_recusado(tmp_path):
+    item = json.loads((AQUI.parent / "tests" / "fixtures" / "natal.item.json").read_text(encoding="utf-8"))
+    arq = _indice(tmp_path, (item,))
+    j = json.loads(arq.read_text(encoding="utf-8"))
+    j["pacotes"][0]["hinario"]["url"] = "https://outro.exemplo/x.json"
+    arq.write_text(json.dumps(j), encoding="utf-8")
+    assert V.main(["--lib", str(LIB), "--indice", str(arq)]) == 1
+
+
+def test_rede_dos_pacotes_extras_compara_tamanho_e_sha():
+    dados = b"conteudo"
+    ok = {"id": "x", "hinario": {"url": "u", "bytes": len(dados), "sha256": hashlib.sha256(dados).hexdigest()}}
+    ruim = {"id": "y", "hinario": {"url": "u", "bytes": 3, "sha256": "0" * 64}}
+    from manifestos_rede import conferir_rede_extras  # noqa: E402
+
+    assert conferir_rede_extras([ok], lambda url: dados) == []
+    assert len(conferir_rede_extras([ruim], lambda url: dados)) == 1

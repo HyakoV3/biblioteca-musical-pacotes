@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Monta o `indice.json` (I-25): o índice remoto dos pacotes, que o app lê ao abrir para saber se há versão nova SEM precisar de APK novo.
 
-Uso:  python3 tools/montar-indice.py [--lib ../biblioteca-musical/src/lib] [--saida saida/indice.json] [--app-minimo 0.3.37] [--aplicar]
+Uso:  python3 tools/montar-indice.py [--lib ../biblioteca-musical/src/lib] [--saida saida/indice.json] [--app-minimo 0.3.37] [--pacote-extra natal.item.json ...] [--aplicar]
 
 O índice junta os três manifestos que estão na `main` do app (`src/lib/hinario/manifesto.json`, `src/lib/partituras/manifesto.json` e `src/lib/sons/manifesto.json`; `--lib` aponta
 para a pasta `src/lib` de um clone do app), no mesmo desenho deles. Fluxo para trocar um pacote sem APK: publique o arquivo novo (release `hinario-<sha8>` etc.), refaça o manifesto com `tools/montar-manifesto-*.py`, rode este script
@@ -9,6 +9,8 @@ e publique o `indice.json` no release `indice` do repositório de pacotes (a pub
 release do repositório de pacotes, tamanho e SHA-256 válidos; o resto do índice é descartado (src/lib/indice/indice.ts).
 
 SIMULAÇÃO por padrão: sem `--aplicar` só mostra o que gravaria. Este script NUNCA publica nada: grava só o arquivo local.
+`--pacote-extra ITEM.json` (repetível): acrescenta um pacote extra de hinos em `pacotes[]` (o `<id>.item.json` de `tools/gerar-pacote-extra.py`; o endereço é o do release `<id>-<sha8 do hinário>`);
+sem ele o índice não ganha o campo `pacotes`. `--app-minimo-extras X.Y.Z` (padrão 1.3.3, a PRÓXIMA versão do app, a que traz a função: a 1.3.2 não a tem) vai no `appMinimo` de cada pacote extra.
 `--app-minimo X.Y.Z`: o app mais antigo que isto ignora o índice inteiro (para um formato de pacote que ele não entende).
 """
 import argparse
@@ -20,6 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from aplicar import aplicar_ou_simular, flag_aplicar  # noqa: E402
 from manifesto.pacote import gravar_manifesto  # noqa: E402
+from pacotes_extras import APP_MINIMO_PADRAO, erros_da_lista, montar_item  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 LIB = RAIZ.parent / "biblioteca-musical" / "src" / "lib"  # o clone do app ao lado deste (ou use --lib)
@@ -103,8 +106,8 @@ def _validar_app_minimo(app_minimo: str) -> None:
         raise ValueError("--app-minimo é uma versão X.Y.Z")
 
 
-def montar(app_minimo: str | None, lib: Path = LIB) -> dict:
-    """O índice, a partir dos manifestos de `lib`. Levanta ValueError (ou OSError/JSONDecodeError ao ler) se algum não serve."""
+def montar(app_minimo: str | None, lib: Path = LIB, extras: tuple = ()) -> dict:
+    """O índice, a partir dos manifestos de `lib`. `extras` = (itens do gerador sem endereço, `appMinimo` deles); sem itens, sem o campo `pacotes`. Levanta ValueError (ou OSError/JSONDecodeError ao ler) se algum não serve."""
     ler = lambda sub: json.loads((lib / sub / "manifesto.json").read_text(encoding="utf-8"))  # noqa: E731
     hinario, partituras, sons = ler("hinario"), ler("partituras"), ler("sons")
     if hinario.get("pacote"):
@@ -116,6 +119,11 @@ def montar(app_minimo: str | None, lib: Path = LIB) -> dict:
         _validar_app_minimo(app_minimo)
         indice["appMinimo"] = app_minimo
     indice.update({"hinario": hinario, "partituras": partituras, "sons": sons})
+    itens, app_extras = extras if extras else ((), APP_MINIMO_PADRAO)
+    if itens:
+        indice["pacotes"] = [montar_item(i, app_extras) for i in itens]
+        if erros := erros_da_lista(indice["pacotes"]):
+            raise ValueError("; ".join(erros))
     tamanho = len((json.dumps(indice, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
     if tamanho > LIMITE_BYTES:
         raise ValueError(f"o índice tem {tamanho:,} bytes e o app recusa acima de {LIMITE_BYTES:,}")
@@ -127,15 +135,17 @@ def main() -> int:
     ap.add_argument("--lib", type=Path, default=LIB, help="a pasta src/lib de um clone do app (onde estão os manifestos)")
     ap.add_argument("--saida", type=Path, default=PADRAO)
     ap.add_argument("--app-minimo", default=None, help="versão mínima do app que aceita este índice (X.Y.Z)")
+    ap.add_argument("--pacote-extra", type=Path, action="append", default=[], help="o <id>.item.json de tools/gerar-pacote-extra.py (repetível)")
+    ap.add_argument("--app-minimo-extras", default=APP_MINIMO_PADRAO, help=f"appMinimo dos pacotes extras (X.Y.Z; padrão {APP_MINIMO_PADRAO}, a próxima versão do app)")
     flag_aplicar(ap)
     a = ap.parse_args()
     try:
-        indice = montar(a.app_minimo, a.lib)
-    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        indice = montar(a.app_minimo, a.lib, (tuple(json.loads(c.read_text(encoding="utf-8")) for c in a.pacote_extra), a.app_minimo_extras))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:  # JSONDecodeError é ValueError
         print(f"erro: {e}", file=sys.stderr)
         return 2
     texto = json.dumps(indice, indent=1, ensure_ascii=False) + "\n"
-    resumo = f"{a.saida}: {len(texto.encode('utf-8')):,} bytes, {len(indice['partituras']['pacotes'])} tons, {len(indice['sons']['pacotes'])} pacote(s) de sons"
+    resumo = f"{a.saida}: {len(texto.encode('utf-8')):,} bytes, {len(indice['partituras']['pacotes'])} tons, {len(indice['sons']['pacotes'])} pacote(s) de sons, {len(indice.get('pacotes', []))} pacote(s) extra(s)"
     if not aplicar_ou_simular(a.aplicar, f"gravaria o índice em {resumo}"):
         return 0
     gravar_manifesto(a.saida, indice)  # mesmo JSON de `texto` (indent=1, UTF-8, \n no fim), criando a pasta

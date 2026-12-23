@@ -49,3 +49,9 @@ def conferir_rede(lib: Path, baixar=_baixar) -> list[str]:
     """Baixa os pacotes e compara tamanho e SHA-256 (hinário e partituras) e o tamanho do zip (sons)."""
     erros = [e for rotulo, p in _pacotes_de_arquivo(lib) for e in _confere((rotulo, p), baixar)]
     return erros + _erros_dos_zips(lib, baixar)
+
+
+def conferir_rede_extras(pacotes: list, baixar=_baixar) -> list[str]:
+    """Baixa o hinário e as partituras de cada pacote extra do índice (`pacotes[]`) e compara tamanho e SHA-256."""
+    partes = [(f"pacote {p['id']} {parte}", p[parte]) for p in pacotes for parte in ("hinario", "partituras") if parte in p]
+    return [e for rotulo, parte in partes for e in _confere((rotulo, parte), baixar)]
