@@ -5,9 +5,9 @@ Cada pasta de hino traz um fragmento (o formato do gerador de pacotes, com um hi
 o caminho do `.ly` com a pasta do hino, para o gerador achar tudo a partir de fontes/<pacote>/.
 
 Uso:  python3 tools/juntar-letras.py                      # SIMULA (padrão): diz o que gravaria, sem gravar
-      python3 tools/juntar-letras.py --aplicar            # grava fontes/tradicionais/letras.json
+      python3 tools/juntar-letras.py --aplicar            # grava fontes/<pacote>/letras.json (padrão: tradicionais)
       python3 tools/juntar-letras.py --conferir           # não grava: sai com erro se o letras.json único está fora de dia
-      python3 tools/juntar-letras.py --pacote tradicionais
+      python3 tools/juntar-letras.py --pacote natal
 """
 import argparse
 import json
@@ -45,7 +45,7 @@ def texto(dados: dict) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--pacote", default="tradicionais", help="pasta em fontes/ (padrão: tradicionais)")
+    ap.add_argument("--pacote", default="tradicionais", help="pasta em fontes/ (natal, tradicionais; padrão: tradicionais)")
     ap.add_argument("--aplicar", "--apply", action="store_true", help="grava (sem isto só simula)")
     ap.add_argument("--conferir", action="store_true", help="não grava: sai com erro se estiver fora de dia")
     a = ap.parse_args(argv)

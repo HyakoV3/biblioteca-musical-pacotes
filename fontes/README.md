@@ -3,22 +3,22 @@
 Fontes de **domínio público** dos pacotes novos, uma pasta por pacote e uma subpasta por hino. Nada aqui é texto ou música sob direitos de terceiros (isso fica fora do Git, em `content/`, que é ignorado).
 
 ```
-fontes/tradicionais/                 pacote "Hinos tradicionais" (id `tradicionais`)
-  letras.json                        o letras.json ÚNICO do pacote (gerado: tools/juntar-letras.py)
+fontes/<pacote>/                     um pacote: `natal` ("Natal", faixa 2001 a 2999) e `tradicionais` ("Hinos tradicionais", faixa 1001 a 1999)
+  letras.json                        o letras.json ÚNICO do pacote (gerado: tools/juntar-letras.py --pacote <pacote>)
   <hino>/ficha.md                    procedência: autores e óbitos, edição datada, SHA-256, licença/risco e o que falta provar
   <hino>/<arquivo>.ly                a partitura em LilyPond (SATB), fonte da música
   <hino>/letras.json                 FRAGMENTO com o hino (letra alinhada às notas do soprano); é a fonte de verdade da letra
 ```
 
-Hinos (número no pacote): 1 `silent-night`, 2 `abide-with-me`, 3 `adeste-fideles`, 4 `mighty-fortress`. As fichas marcam o **risco B** aceito pelo responsável em 2026-12-22 (a obra é livre; falta provar uma peça, como o harmonizador); a lista da procedência está em `docs/licencas-de-terceiros.md`.
+Os números dos fragmentos são **locais** (1..N em cada pacote; o gerador soma o deslocamento da faixa). `natal`: 1 `silent-night`, 2 `adeste-fideles`, 3 `first-noel`, 4 `o-little-town`, 5 `veni-emmanuel`, 6 `what-child-is-this`, 7 `it-came-upon`, 8 `angels-from-the-realms`, 9 `away-in-a-manger`. `tradicionais`: 1 `abide-with-me`, 2 `mighty-fortress`. As fichas marcam o **risco B** aceito pelo responsável em 2026-12-22 (a obra é livre; falta provar uma peça, como o harmonizador); a lista da procedência está em `docs/licencas-de-terceiros.md`.
 
 ## Gerar o pacote localmente
 
-1. Editar o fragmento do hino e rodar `python3 tools/juntar-letras.py --aplicar` (sem `--aplicar` só simula; `--conferir` acusa o que está fora de dia).
+1. Editar o fragmento do hino e rodar `python3 tools/juntar-letras.py --pacote <pacote> --aplicar` (sem `--aplicar` só simula; `--conferir` acusa o que está fora de dia).
 2. Gerar o pacote numa pasta temporária (nada é publicado):
 
 ```
-python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta temporária> --id tradicionais --nome "Hinos tradicionais" --partituras --aplicar
+python3 tools/gerar-exemplo.py --fontes fontes/natal --saida <pasta temporária> --id natal --nome "Natal" --partituras --aplicar
 ```
 
 O `gerar-exemplo.py` precisa do `cargo` (compila o conversor `tools/mscx2json`) e, para os SVG, do pacote Python `verovio` (versão fixada em `requirements.txt`). Os `.mscx` e o MusicXML intermediários vão para `<saida>/fontes/`. O resultado (`hinario.json` e `partituras/*.svg`) é aceito pelo leitor do app (conferido com o teste `arquivo_real_de_amostra_e_aceito`).

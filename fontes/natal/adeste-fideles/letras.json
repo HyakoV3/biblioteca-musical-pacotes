@@ -1,12 +1,12 @@
 {
  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais'. Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela; no início da estrofe, a anacruse sem sílaba), '+' junta duas palavras numa nota. O alinhamento letra x nota é decisão editorial (a partitura do Mutopia não traz letra). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
  "hinario": {
-  "id": "tradicionais",
-  "nome": "Hinos tradicionais"
+  "id": "natal",
+  "nome": "Natal"
  },
  "hinos": [
   {
-   "numero": 3,
+   "numero": 2,
    "titulo": "O Come, All Ye Faithful",
    "titulos": {
     "pt": "Adeste Fideles",

@@ -1,4 +1,4 @@
-# Ficha: O Come, O Come, Emmanuel (Veni, Veni, Emmanuel), hino 7 do pacote "Hinos tradicionais"
+# Ficha: O Come, O Come, Emmanuel (Veni, Veni, Emmanuel), hino 5 do pacote "Natal"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-22. Não é parecer jurídico.
 
@@ -16,7 +16,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 | (não copiado aqui) `O_Come_O_Come_Emmanuel-Veni_Emmanuel.abc` | Origem das notas e do alinhamento, do Open Hymnal | `21b6f924669bdc38500f3aae88e2518334f43c314a33f7578c4d31ee87a9a8aa` |
 | (não copiado aqui) `veniemma.ly` do Mutopia | Só comparação, **não usado** | `985895a084729980da17758720e4aa0db3a86bb7fca9dde9a1db33874572be07` |
 | (não copiada aqui) imagem da página de 1917 | Hino 1, página 3 | `e5b7e2747b2c67c12a36edb3e6f8d89109131f1248518db28d04872939fadcf6` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 7; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 5; `hinario.id` `natal`) | |
 
 ## Autores
 
@@ -55,5 +55,5 @@ Brasil: Neale (1866) livre desde 1º/jan/1937; melodia anônima, domínio públi
 ## Como gerar (só para conferir)
 
 ```sh
-python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta fora do repositório> --id tradicionais --nome "Hinos tradicionais" --aplicar
+python3 tools/gerar-exemplo.py --fontes fontes/natal --saida <pasta fora do repositório> --id natal --nome "Natal" --aplicar
 ```

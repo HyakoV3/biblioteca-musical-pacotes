@@ -1,6 +1,6 @@
 # Angels, From the Realms of Glory (Regent Square): ficha de procedência e risco
 
-Hino número 10 do pacote "Hinos tradicionais" (id provisório `tradicionais`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
+Hino número 8 do pacote "Natal" (id `natal`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
 
 **RISCO: B (aceito pelo usuário em 2026-12-22).** Letra de Montgomery (m. 1854) e música de Smart (m. 1879) estão livres; a edição datada de origem (1867) **não foi aberta** e as duas digitações (Mutopia e Open Hymnal) podem derivar da mesma fonte.
 
@@ -10,7 +10,7 @@ Hino número 10 do pacote "Hinos tradicionais" (id provisório `tradicionais`), 
 |---|---|---|
 | `regent_square.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `87554f56f869878415a550582d47d8e5686dadcc4b52c4e2eb20708b094c6bbe` |
 | (não copiado aqui) `Angels_From_The_Realms_Of_Glory-Regent_Square.abc` | Letra e conferência da música, do Open Hymnal | `fec79e236ed1cf0c2e91608f07af43626708b5edc3acdf5a2d2cc1185ac32fa2` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 10; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 8; `hinario.id` `natal`) | |
 
 ## Autores
 

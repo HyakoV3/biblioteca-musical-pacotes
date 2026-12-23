@@ -1,4 +1,4 @@
-# Ficha: The First Noel, hino 5 do pacote "Hinos tradicionais"
+# Ficha: The First Noel, hino 3 do pacote "Natal"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-22. Não é parecer jurídico.
 
@@ -14,7 +14,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 | `first_noel.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `9c3826496117f17e3bd1768020371a93194796ef9f12041afb54ad7e37daa923` |
 | (não copiado aqui) `The_First_Noel-The_First_Noel.abc` | Conferência da música e guia do alinhamento da letra, do Open Hymnal | `777e3e5be0f1ef91f61542397709d55b80bb39ad31929ac400a3c4a2795a24d4` |
 | (não copiada aqui) imagem da página de 1911 | Hino 66 (página impressa 64) | `3f1cce5b6ef2d189935d992e2f55455e7cff4f77a1288a6905cc610ceaa0aceb` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 5; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 3; `hinario.id` `natal`) | |
 
 ## Autores
 
@@ -51,5 +51,5 @@ Brasil: autor desconhecido, domínio público (art. 45, II, da Lei 9.610/98); a 
 ## Como gerar (só para conferir)
 
 ```sh
-python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta fora do repositório> --id tradicionais --nome "Hinos tradicionais" --aplicar
+python3 tools/gerar-exemplo.py --fontes fontes/natal --saida <pasta fora do repositório> --id natal --nome "Natal" --aplicar
 ```

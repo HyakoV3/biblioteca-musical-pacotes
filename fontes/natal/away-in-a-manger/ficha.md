@@ -1,6 +1,6 @@
 # Away in a Manger (Mueller): ficha de procedência e risco
 
-Hino número 11 do pacote "Hinos tradicionais" (id provisório `tradicionais`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
+Hino número 9 do pacote "Natal" (id `natal`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
 
 **RISCO: B (aceito pelo usuário em 2026-12-22).** Música de Murray (m. 1905) e letra anônima de 1885 estão livres, mas as vozes inferiores do `.ly` **não coincidem** com as da edição datada de 1919 (nem com o ABC que a segue): a harmonização do `.ly` não tem fonte provada.
 
@@ -10,7 +10,7 @@ Hino número 11 do pacote "Hinos tradicionais" (id provisório `tradicionais`), 
 |---|---|---|
 | `mueller.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `452892017f5b9487375d28787e1caafba190928191563c7a9d42ab1d4ba83f65` |
 | (não copiado aqui) `Away_In_A_Manger-Mueller.abc` | Letra e conferência da música, do Open Hymnal | `e356f247be9906f6c158ba5a872e9592eaf1972ddc37725cb7716db40046c691` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 11; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 9; `hinario.id` `natal`) | |
 
 ## Autores
 

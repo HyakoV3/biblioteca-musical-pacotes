@@ -1,4 +1,4 @@
-# Ficha: A Mighty Fortress Is Our God (Ein feste Burg), hino 4 do pacote "Hinos tradicionais"
+# Ficha: A Mighty Fortress Is Our God (Ein feste Burg), hino 2 do pacote "Hinos tradicionais"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Conferido em 2026-12-22.
 
@@ -13,7 +13,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 - **Obra:** "Ein feste Burg", melodia atribuída a **Martin Luther**, **1483-11-10 a 1546-02-18**, c. 1529 (a atribuição é a que o próprio arquivo e os hinários trazem; é tradicional).
   Fontes do óbito: Wikipédia (en) <https://en.wikipedia.org/wiki/Martin_Luther> e Wikidata Q9554 <https://www.wikidata.org/wiki/Q9554>.
 - **Edição:** Mutopia Project, "Ein' Feste Burg (hymntune)", digitação de Steve Dunlop, 2008-01-12 (página <https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1237>); arquivo <https://www.mutopiaproject.org/ftp/LutherM/ein_feste_burg/ein_feste_burg.ly>.
-- **Licença do `.ly`:** `copyright = "Public Domain"` (marca "No rights reserved" do Mutopia; o rodapé diz "placed in the public domain by the typesetter", <http://creativecommons.org/licenses/publicdomain>). Cópia **sem alteração** do mesmo arquivo que já está em `src-tauri/exemplo/fontes/ein_feste_burg.ly` (hino 1 do pacote de exemplo).
+- **Licença do `.ly`:** `copyright = "Public Domain"` (marca "No rights reserved" do Mutopia; o rodapé diz "placed in the public domain by the typesetter", <http://creativecommons.org/licenses/publicdomain>). Cópia **sem alteração** do mesmo arquivo que já está em `src-tauri/exemplo/fontes/ein_feste_burg.ly` (hino 2 do pacote de exemplo).
 - **SHA-256:** `ein_feste_burg.ly` `db6a3526fb4b3114adb5f97884bf486d81d4be656391260b17bb54a8ec2b2263`.
 - **Ritmo:** **isorrítmico** (quase todas as notas em semínimas, com colcheias de passagem), 4/4 com anacruse, em Dó maior, 18 compassos mais a anacruse. O soprano confere com o do *Army and Navy Hymnal* (1920, também em Dó) nas 9 frases, lido no código da Wikisource. Com o *Open Hymnal* (isorrítmico, em Ré) só as 4 primeiras frases coincidem: a segunda metade da melodia e as harmonizações divergem.
 
@@ -36,7 +36,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 - **Ritmo e alinhamento:** versão isorrítmica; as sílabas de Hedge foram postas nas notas como no *Open Hymnal* (aqui só como guia): cada estrofe tem 9 versos, de 10, 9, 10, 9, 6, 6, 6, 6 e 9 notas com marca (71 por estrofe); os versos de 10 notas usam `for- _ tress` e `is _ our` (colcheias em duas notas) e os de 9 a melisma de 3 notas (`fail- _ _ ing`). O gerador confere a conta de marcas e notas.
 - **Títulos:** `titulo` é o original em inglês ("A Mighty Fortress Is Our God"); `titulos` traz o nome consagrado em português e em espanhol (a chave `en` falta de propósito, pela regra do gerador). A autoria dessas traduções de título não tem registro específico.
 - **Andamento:** 112 semínimas por minuto, o do `.mid` do Mutopia.
-- **Fragmento:** `letras.json` aqui é só um fragmento (`hinario.id` provisório `tradicionais`, `numero` 4); uma etapa final monta o `letras.json` único do pacote.
+- **Fragmento:** `letras.json` aqui é só um fragmento (`hinario.id` `tradicionais`, `numero` 2); uma etapa final monta o `letras.json` único do pacote.
 
 ## Como gerar (só para conferir)
 

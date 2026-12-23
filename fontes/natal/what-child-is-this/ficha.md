@@ -1,4 +1,4 @@
-# Ficha: What Child Is This? (Greensleeves), hino 8 do pacote "Hinos tradicionais"
+# Ficha: What Child Is This? (Greensleeves), hino 6 do pacote "Natal"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-22. Não é parecer jurídico.
 
@@ -14,7 +14,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 | `greensleeves.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `e580b31e882580d7f96d52e8aafd79b8e2f4e89ad9b32c360af9f5814a2d7a37` |
 | (não copiado aqui) `What_Child_Is_This-Greensleeves.abc` | Só comparação e guia do alinhamento da letra, do Open Hymnal | `ac1df40db69a32bf52557c4a2b4acad8dd8967e04e2f5ac0c2b9e172dd4d645c` |
 | (não copiadas aqui) imagens da edição de 1878 | folhas n191 e n192 | `9c39816dd861d7a4a2db434987b73d84704043803314743deeb9e9de53d13e26` e `b9d4e1db5d09516060b2624b5ab716d1e6a38f658ca9e3906575a09bc2c539c5` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 8; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 6; `hinario.id` `natal`) | |
 
 ## Autores
 
@@ -51,5 +51,5 @@ Brasil: Dix (1898) livre desde 1º/jan/1969; melodia anônima, domínio público
 ## Como gerar (só para conferir)
 
 ```sh
-python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta fora do repositório> --id tradicionais --nome "Hinos tradicionais" --aplicar
+python3 tools/gerar-exemplo.py --fontes fontes/natal --saida <pasta fora do repositório> --id natal --nome "Natal" --aplicar
 ```
