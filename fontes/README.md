@@ -10,7 +10,9 @@ fontes/<pacote>/                     um pacote: `natal` ("Natal", faixa 2001 a 2
   <hino>/letras.json                 FRAGMENTO com o hino (letra alinhada às notas do soprano); é a fonte de verdade da letra
 ```
 
-Os números dos fragmentos são **locais** (1..N em cada pacote; o gerador soma o deslocamento da faixa). `natal`: 1 `silent-night`, 2 `adeste-fideles`, 3 `first-noel`, 4 `o-little-town`, 5 `veni-emmanuel`, 6 `what-child-is-this`, 7 `it-came-upon`, 8 `angels-from-the-realms`, 9 `away-in-a-manger`. `tradicionais`: 1 `abide-with-me`, 2 `mighty-fortress`. As fichas marcam o **risco B** aceito pelo responsável em 2026-12-22 (a obra é livre; falta provar uma peça, como o harmonizador); a lista da procedência está em `docs/licencas-de-terceiros.md`.
+Os números dos fragmentos são **locais** (1..N em cada pacote; o gerador soma o deslocamento da faixa). `natal`: 1 `silent-night`, 2 `adeste-fideles`, 3 `first-noel`, 4 `o-little-town`, 5 `veni-emmanuel`, 6 `what-child-is-this`, 7 `it-came-upon`, 8 `angels-from-the-realms`, 9 `away-in-a-manger`. `tradicionais`: 1 `abide-with-me`, 2 `mighty-fortress`, 3 `nearer-my-god-to-thee`, 4 `blessed-assurance`, 5 `come-thou-fount`. As fichas marcam o **risco B** aceito pelo responsável em 2026-12-22 (a obra é livre; falta provar uma peça, como o harmonizador); a lista da procedência está em `docs/licencas-de-terceiros.md`.
+
+**Pendentes:** `fontes/<pacote>/_pendentes/<hino>/` guarda o hino que ficou de fora do pacote até a prova chegar (hoje: `tradicionais/_pendentes/it-is-well`). O `juntar-letras.py` só lê `fontes/<pacote>/<hino>/letras.json`, então a pasta é ignorada; a ficha segue sob `tools/conferir-repositorio.py` (SHA-256 do `.ly`). Voltar: `git mv` para `fontes/<pacote>/`, pôr o `numero` no fim da fila e rodar `juntar-letras.py --aplicar`. Enquanto nada foi publicado, a lista 1..N fecha o buraco (por isso `come-thou-fount` é o 5); depois de publicado, o número nunca é reaproveitado.
 
 ## Gerar o pacote localmente
 

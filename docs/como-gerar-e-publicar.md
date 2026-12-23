@@ -88,6 +88,8 @@ O próximo pacote usa `3001 a 3999`, e assim por diante (`k*1000 + 1` a `k*1000 
 
 Os fragmentos `fontes/<pacote>/<hino>/letras.json` guardam o número **local** (1..N, sem falta nem repetição: `tools/juntar-letras.py` confere). O arquivo `fontes/<pacote>/pacote.json` traz `faixaInicio` (o 1º número do bloco) e `licenca` (texto do pacote, até 300 caracteres); `juntar-letras.py` os põe no cabeçalho `hinario` do `letras.json` único. O gerador soma o deslocamento: o hino local `n` sai com o número `faixaInicio + n - 1` (o 3º hino de `natal` é o 2003), grava `hinario.faixa = [faixaInicio, faixaInicio + 998]` e nomeia as partituras com o número da faixa (`partituras/hino-2003.svg`). `--faixa-inicio N` no `gerar-exemplo.py` vale mais que o `pacote.json`. Como o número é a chave de gravações, favoritos e partituras no app, **nunca renumere um hino já publicado**: hino novo entra no fim (próximo local), e um removido deixa o buraco.
 
+Hino que fica de fora até a prova chegar vai para `fontes/<pacote>/_pendentes/<hino>/` (`git mv`; o `juntar-letras.py` não lê essa pasta, a ficha continua conferida). Só antes da primeira publicação se fecha o buraco renumerando o fim da fila; depois, o número fica vago.
+
 ### 7.2 Créditos por hino (no fragmento)
 
 Cada fragmento traz `creditos` (validado pelo gerador, `tools/exemplo/procedencia.py`): `letra`, `musica`, `traducao` e `edicao` (até 200 caracteres), `licenca` (até 80) e `risco` (`baixo`, `medio`, `alto`). Preencha a partir da `ficha.md`; **não invente**: dado que a ficha não traz fica ausente. Risco B da ficha vira `medio`, salvo se a ficha disser outra coisa.

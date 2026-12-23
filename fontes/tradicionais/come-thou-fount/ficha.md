@@ -1,4 +1,4 @@
-# Ficha: Come, Thou Fount of Every Blessing (Nettleton), hino 6 do pacote "Hinos tradicionais"
+# Ficha: Come, Thou Fount of Every Blessing (Nettleton), hino 5 do pacote "Hinos tradicionais"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-23. Não é parecer jurídico. **Em inglês.**
 
@@ -15,7 +15,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 | (não copiado aqui) `Come_Thou_Fount-Nettleton.abc` | Origem das notas e do alinhamento, do Open Hymnal | `3dd28cd1f38563c4c7de02d0d81aac05e2f9f93b37a3d9f2c21c97b617937be7` |
 | (não copiado aqui) `nettleton.ly` do Mutopia ("Netteton") | Só comparação, **não usado** | `50037b9400499b3ce16a4a0dd5dddbf8daf0005af4c4bd23323299ed6b544814` |
 | (não copiada aqui) imagem da página de 1921 | `https://archive.org/download/evangelicalhymna00evan/page/n218_w1600.jpg` | `dd3abe0d1141a6c955a9b6f6f1209eee77531861c894e02a7ef6137a3b69ebac` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 6; `hinario.id` `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 5; `hinario.id` `tradicionais`) | |
 
 ## Autores
 
