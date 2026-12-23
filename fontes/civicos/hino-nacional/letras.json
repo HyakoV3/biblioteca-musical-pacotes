@@ -1,0 +1,82 @@
+{
+ "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): tools/juntar-letras.py junta os fragmentos de fontes/civicos/*/ no letras.json único. Cada marca é uma nota com sílaba ('sil-' continua a palavra; '_' nota sem sílaba, a anterior segue nela; '+' junta duas palavras numa nota). UMA voz (melodia em uníssono); nenhuma harmonização (Lei 5.700, art. 34). Procedência e riscos: ficha.md desta pasta.",
+ "hinario": {
+  "id": "civicos",
+  "nome": "Hinos cívicos"
+ },
+ "hinos": [
+  {
+   "numero": 1,
+   "titulo": "Hino Nacional Brasileiro",
+   "titulos": {
+    "es": "Himno Nacional Brasileño"
+   },
+   "letrista": "Joaquim Osório Duque-Estrada (1909; texto oficial de 1922)",
+   "compositor": "Francisco Manuel da Silva (1831)",
+   "creditos": {
+    "letra": "Joaquim Osório Duque-Estrada (1864-1927); texto oficial pelo Decreto 15.671/1922 (Lei 5.700/1971, Anexo 6)",
+    "musica": "Francisco Manuel da Silva (1795-1865), melodia de c. 1831; só a linha de canto, em uníssono",
+    "edicao": "Almanack do Correio da Manhã, 1913, pp. 81-87 (melodia); transcrição própria, conferida com o Anexo 7 da Lei 5.700/1971; sem harmonização",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "hino-nacional.ly",
+   "vozes_ly": [
+    "Melodia"
+   ],
+   "andamento": 120,
+   "estrofes": [
+    [
+     "Ou- vi- ram do+I- pi- ran- ga+as mar- gens plá- ci- das",
+     "De+um po- vo+he- rói- co+o bra- do re- tum- ban- te",
+     "E+o sol da li- ber- da- de+em rai- os ful- gi- dos",
+     "Bri- lhou no céu da Pá- tria nes- se+ins- tan- te",
+     "Se+o pe- nhor des- sa+i- gual- da- de",
+     "Con- se- gui- mos con- quis- tar com bra- ço for- te",
+     "Em teu sei- o ó Li- ber- da- de",
+     "De- sa- fi- a+o nos- so pei- to+a pró- pria mor- te",
+     "Ó Pátria a- mada I- do- la- tra- da Sal- ve Sal- ve",
+     "Bra- sil um so- nho+in- ten- so+um ra- io ví- vi- do",
+     "De+a- mor e de+es- pe- ran- ça+à ter- ra des- ce",
+     "Se+em teu for- mo- so céu ri- so- nho+e lím- pi- do",
+     "A+i- ma- gem do Cru- zei- ro res- plan- de- ce",
+     "Gi- gan- te pe- la pró- pria na- tu- re- za",
+     "És be- lo+és for- te+im- pá- vi- do co- los- so",
+     "E+o teu fu- tu- ro+es- pe- lha+es- sa gran- de- za",
+     "Terra a- do- ra- da",
+     "En- tre+ou- tras mil",
+     "És tu Bra- sil",
+     "Ó Pá- tria+a- ma- da",
+     "Dos fi- lhos des- te so- lo+és mãe gen- til",
+     "Pá- tria+a- ma- da",
+     "Bra- sil"
+    ],
+    [
+     "Dei- ta- do+e- ter- na- men- te+em ber- ço+es- plên- di- do",
+     "Ao som do mar e+à luz do céu pro- fun- do",
+     "Ful- gu- ras+ó Bra- sil flo- rão da A- mé- ri- ca",
+     "I- lu- mi- na- do+ao sol do No- vo Mun- do",
+     "Do que+a ter- ra mais gar- ri- da",
+     "Teus ri- so- nhos lin- dos cam- pos têm mais flo- res",
+     "“Nos- sos bos- _ ques têm mais vi- da”",
+     "“Nos- sa vi- da” no teu sei- o “mais a- mo- res”",
+     "Ó Pátria a- mada I- do- la- tra- da Sal- ve Sal- ve",
+     "Bra- sil de+a- mor e- ter- no se- ja sím- bo- lo",
+     "O lá- ba- ro que+os- ten- tas es- tre- la- do",
+     "E di- ga+o ver- de lou- ro des- ta flâ- mu- la",
+     "Paz no fu- tu- ro+e gló- ria no pas- sa- do",
+     "Mas se+er- gues da jus- ti- ça+a cla- va for- te",
+     "Ve- rás que+um fi- lho teu não fo- ge+à lu- ta",
+     "Nem te- me quem te+a- do- ra+a pró- pria mor- te",
+     "Terra a- do- ra- da",
+     "En- tre+ou- tras mil",
+     "És tu Bra- sil",
+     "Ó Pá- tria+a- ma- da",
+     "Dos fi- lhos des- te so- lo+és mãe gen- til",
+     "Pá- tria+a- ma- da",
+     "Bra- sil"
+    ]
+   ]
+  }
+ ]
+}

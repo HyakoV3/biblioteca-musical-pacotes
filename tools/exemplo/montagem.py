@@ -47,7 +47,7 @@ def _contexto(hino: dict, soprano: Voz) -> dict:
     n, d = soprano.compasso
     medida = Fraction(n * 4, d)
     return {"compasso": (n, d), "medida": medida, "grupo": Fraction(3, 2) if d == 8 and n % 3 == 0 else Fraction(1),
-            "armadura": armadura_em_numero(*soprano.armadura), "andamento": hino["andamento"], "nomes": NOMES_VOZ, "hino": hino}
+            "armadura": armadura_em_numero(*soprano.armadura), "andamento": hino["andamento"], "nomes": NOMES_VOZ, "hino": hino, "quantas": len(hino["vozes_ly"])}
 
 
 def preparar(hino: dict, pasta: Path) -> tuple[str, str]:

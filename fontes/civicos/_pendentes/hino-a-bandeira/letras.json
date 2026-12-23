@@ -1,0 +1,55 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final junta os fragmentos de fontes/civicos/*/ no letras.json único. Cada marca é uma nota do soprano com sílaba ('sil-' continua a palavra, '+' junta duas palavras numa nota). Só a 'quadra' do hino foi transcrita; o refrão ('Recebe o afecto...') não. Procedência e dúvidas: ficha.md desta pasta.",
+  "hinario": {
+    "id": "civicos",
+    "nome": "Hinos cívicos"
+  },
+  "hinos": [
+    {
+      "numero": 3,
+      "titulo": "Hino à Bandeira",
+      "titulos": {
+        "pt": "Hino à Bandeira",
+        "es": "Himno a la Bandera"
+      },
+      "letrista": "Olavo Bilac (1906)",
+      "compositor": "Francisco Braga (1906)",
+      "creditos": {
+        "letra": "Olavo Bilac (1865-1918), 1906",
+        "musica": "Francisco Braga (1868-1945), 1906",
+        "edicao": "O Malho, nº 183, Rio de Janeiro, 1906 (IMSLP #646967); transcrição própria da linha de canto, só da quadra, sem o refrão",
+        "licenca": "Domínio público",
+        "risco": "baixo"
+      },
+      "ly": "hino-a-bandeira.ly",
+      "vozes_ly": ["Melodia"],
+      "andamento": 108,
+      "estrofes": [
+        [
+          "Sal- ve lin- do pen- dão da+es pe- ran- ça",
+          "Sal- ve sím- bo- lo au- gus- to da paz",
+          "Tu a no- bre pre- sen- ça+à lem- bran- ça",
+          "A gran- de za da Pá- tria nos traz"
+        ],
+        [
+          "Em teu sei- o for- mo- so re- tra- tas",
+          "Es- te céu de pu- rís- si- mo a- zul",
+          "A ver- du- ra sem par des- tas ma- tas",
+          "E+o es- plen- dor do Cru- zei- ro do+Sul"
+        ],
+        [
+          "Con- tem- plan- do+o teu vul- to sa- gra- do",
+          "Com- pre- en- de- mos o nos- so de- ver",
+          "E+o Bra- sil por seus fi- lhos a- ma- do",
+          "Po- de- ro- so+e fe- liz há de ser"
+        ],
+        [
+          "So- bre+a+i- men- sa na- ção bra- si- lei- ra",
+          "Nos mo- men- tos de fes- ta ou de dor",
+          "Pai- ra sem- pre sa- gra- da ban- dei- ra",
+          "Pa- vi- lhão da jus- ti- ça+e do+a- mor"
+        ]
+      ]
+    }
+  ]
+}

@@ -73,7 +73,7 @@ def test_numerado_vai_para_o_hinario_e_so_aceita_booleano():
         com_faixa(_dados(numerado="nao"), None)
 
 
-@pytest.mark.parametrize("pacote,inicio", [("natal", 2001), ("tradicionais", 1001)])
+@pytest.mark.parametrize("pacote,inicio", [("natal", 2001), ("tradicionais", 1001), ("civicos", 3001)])
 def test_fontes_reais_tem_faixa_licenca_e_creditos_validos(pacote, inicio):
     gerar = carregar_script("gerar_exemplo", TOOLS / "gerar-exemplo.py")
     alvo = gerar.Alvo(RAIZ / "fontes" / pacote, Path("/nao-grava"))
@@ -84,7 +84,7 @@ def test_fontes_reais_tem_faixa_licenca_e_creditos_validos(pacote, inicio):
 
 
 @pytest.mark.skipif(not TEM_FERRAMENTAS, reason="precisa do cargo e do verovio")
-@pytest.mark.parametrize("pacote,inicio", [("natal", 2001), ("tradicionais", 1001)])
+@pytest.mark.parametrize("pacote,inicio", [("natal", 2001), ("tradicionais", 1001), ("civicos", 3001)])
 def test_gera_o_pacote_pronto_para_release(tmp_path, pacote, inicio):
     gerar = carregar_script("gerar_pacote_extra", TOOLS / "gerar-pacote-extra.py")
     assert gerar.main([pacote, "--saida", str(tmp_path), "--aplicar"]) == 0

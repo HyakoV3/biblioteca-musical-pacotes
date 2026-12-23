@@ -3,7 +3,7 @@
 Fontes de **domínio público** dos pacotes novos, uma pasta por pacote e uma subpasta por hino. Nada aqui é texto ou música sob direitos de terceiros (isso fica fora do Git, em `content/`, que é ignorado).
 
 ```
-fontes/<pacote>/                     um pacote: `natal` ("Natal", faixa 2001 a 2999) e `tradicionais` ("Hinos tradicionais", faixa 1001 a 1999)
+fontes/<pacote>/                     um pacote: `natal` ("Natal", faixa 2001 a 2999), `tradicionais` ("Hinos tradicionais", faixa 1001 a 1999) e `civicos` ("Hinos cívicos", faixa 3001 a 3999; hinos a UMA voz)
   letras.json                        o letras.json ÚNICO do pacote (gerado: tools/juntar-letras.py --pacote <pacote>)
   <hino>/ficha.md                    procedência: autores e óbitos, edição datada, SHA-256, licença/risco e o que falta provar
   <hino>/<arquivo>.ly                a partitura em LilyPond (SATB), fonte da música

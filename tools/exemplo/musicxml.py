@@ -14,12 +14,36 @@ from .vigas import _vigas
 DIVISOES = 8  # por semínima: dá para a menor figura usada (semicolcheia pontuada = 3/8 de semínima)
 PAUTA_DA_VOZ = [1, 1, 2, 2]
 HASTE_DA_VOZ = ["up", "down", "up", "down"]
-CLAVES = ('<clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef>')
+CLAVE_DE_SOL = '<clef number="1"><sign>G</sign><line>2</line></clef>'
+CLAVE_DE_FA = '<clef number="2"><sign>F</sign><line>4</line></clef>'
+CLAVES = CLAVE_DE_SOL + CLAVE_DE_FA
 
 
 def _altura(e: Evento) -> str:
     alter = f"<alter>{e.alter}</alter>" if e.alter else ""
     return f"<pitch><step>{e.passo.upper()}</step>{alter}<octave>{e.oitava}</octave></pitch>"
+
+
+SUSTENIDOS = "FCGDAEB"  # ordem em que a armadura acrescenta sustenidos (e, ao contrário, bemóis)
+ACIDENTE = {-2: "flat-flat", -1: "flat", 0: "natural", 1: "sharp", 2: "double-sharp"}
+
+
+def alteracoes_da_armadura(fifths: int) -> dict[str, int]:
+    """Passo -> alteração que a armadura já traz (`fifths` > 0: sustenidos; < 0: bemóis)."""
+    return {passo: (1 if fifths > 0 else -1) for passo in (SUSTENIDOS[:fifths] if fifths > 0 else SUSTENIDOS[::-1][:-fifths])}
+
+
+def _acidente(e: Evento, vigentes: dict | None) -> str:
+    """`<accidental>` da nota quando a alteração difere da que vale na pauta (armadura, ou acidente anterior do mesmo compasso na mesma oitava).
+
+    Sem ele o Verovio não desenha o sustenido, o bemol nem o bequadro de uma nota fora da armadura. `vigentes` guarda (passo, oitava) -> alteração e é atualizado.
+    `vigentes` None = não escreve acidentes (o comportamento dos pacotes a quatro vozes já gerados: mudar isso muda os SVG do exemplo do app e dos pacotes natal e
+    tradicionais; só os hinos a uma voz, como os cívicos, usam hoje)."""
+    if vigentes is None:
+        return ""
+    atual = vigentes.get((e.passo.upper(), e.oitava), vigentes.get(e.passo.upper(), 0))
+    vigentes[(e.passo.upper(), e.oitava)] = e.alter
+    return f"<accidental>{ACIDENTE[e.alter]}</accidental>" if e.alter != atual else ""
 
 
 def _liga(p: Peca, posicao: tuple) -> tuple[str, str]:
@@ -38,8 +62,8 @@ def _marcas_de_liga(tag: str, extremos: tuple) -> str:
 
 
 def _figura_xml(p: Peca, ctx: tuple) -> str:
-    """Uma figura do pedaço de evento; `ctx` = (voz, vigas, k, (tipo, pontos, valor), total de figuras)."""
-    voz, vigas, k, (tipo, pontos, valor), total = ctx
+    """Uma figura do pedaço de evento; `ctx` = (voz, vigas, k, (tipo, pontos, valor), total de figuras, alterações vigentes da pauta)."""
+    voz, vigas, k, (tipo, pontos, valor), total, vigentes = ctx
     base = f"<duration>{int(valor * DIVISOES)}</duration>"
     escrita = f"<voice>{voz + 1}</voice><type>{tipo}</type>" + "<dot/>" * pontos
     if p.evento.tipo != "n":  # pausa (a invisível, `s`, não se imprime)
@@ -47,27 +71,34 @@ def _figura_xml(p: Peca, ctx: tuple) -> str:
         return f"<note{invisivel}><rest/>{base}{escrita}<staff>{PAUTA_DA_VOZ[voz]}</staff></note>"
     tie, tied = _liga(p, (k, total))
     haste = f"<stem>{HASTE_DA_VOZ[voz]}</stem><staff>{PAUTA_DA_VOZ[voz]}</staff>"
-    return f"<note>{_altura(p.evento)}{base}{tie}{escrita}{haste}{vigas if total == 1 else ''}{tied}</note>"
+    acidente = _acidente(p.evento, vigentes) if k == 0 else ""
+    if p.liga_de_antes:  # continuação de uma ligadura: não repete o acidente (o estado do compasso já o tem)
+        acidente = ""
+    return f"<note>{_altura(p.evento)}{base}{tie}{escrita}{acidente}{haste}{vigas if total == 1 else ''}{tied}</note>"
 
 
 def _nota(p: Peca, lugar: tuple) -> str:
-    """Um pedaço de evento (uma ou mais figuras, se a duração pedir mais de uma). `lugar` = (voz, vigas)."""
-    voz, vigas = lugar
+    """Um pedaço de evento (uma ou mais figuras, se a duração pedir mais de uma). `lugar` = (voz, vigas, alterações vigentes da pauta)."""
+    voz, vigas, vigentes = lugar
     figs = figuras(p.dur)
-    return "".join(_figura_xml(p, (voz, vigas, k, fig, len(figs))) for k, fig in enumerate(figs))
+    return "".join(_figura_xml(p, (voz, vigas, k, fig, len(figs), vigentes)) for k, fig in enumerate(figs))
 
 
 def _atributos(ctx: dict) -> str:
+    """Hino a uma voz (uníssono, como os hinos cívicos): só a pauta de sol; com mais vozes, o sistema de sol e fá."""
     n, d = ctx["compasso"]
+    uma = ctx.get("quantas") == 1
     return (f"<attributes><divisions>{DIVISOES}</divisions><key><fifths>{ctx['armadura']}</fifths></key>"
-            f"<time><beats>{n}</beats><beat-type>{d}</beat-type></time><staves>2</staves>{CLAVES}</attributes>")
+            f"<time><beats>{n}</beats><beat-type>{d}</beat-type></time><staves>{1 if uma else 2}</staves>{CLAVE_DE_SOL if uma else CLAVES}</attributes>")
 
 
 def _vozes_do_compasso(vozes: list[Medida], ctx: dict) -> str:
     corpo = ""
+    pautas = {}  # pauta -> alterações vigentes no compasso (as vozes da mesma pauta compartilham os acidentes)
     for v, medida in enumerate(vozes):
         vigas = _vigas(medida.pecas, ctx["grupo"])
-        corpo += "".join(_nota(p, (v, vigas[k])) for k, p in enumerate(medida.pecas))
+        vigentes = pautas.setdefault(PAUTA_DA_VOZ[v], alteracoes_da_armadura(ctx["armadura"]) if ctx.get("quantas") == 1 else None)
+        corpo += "".join(_nota(p, (v, vigas[k], vigentes)) for k, p in enumerate(medida.pecas))
         corpo += f"<backup><duration>{int(medida.usado * DIVISOES)}</duration></backup>" if v < len(vozes) - 1 else ""
     return corpo
 

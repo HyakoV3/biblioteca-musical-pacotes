@@ -54,7 +54,7 @@ jobs:
       - run: cargo test --manifest-path tools/mscx2json/Cargo.toml
 
   formato:
-    name: Formato do hinario.json gerado (exemplo, natal e tradicionais)
+    name: Formato do hinario.json gerado (exemplo, natal, tradicionais e civicos)
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -75,16 +75,17 @@ jobs:
           persist-credentials: false
       - name: A saída congelada do conversor é a mesma nos dois repositórios (o app lê a cópia dele; o teste do conversor regenera a daqui)
         run: python3 tools/conferir-fixture-do-app.py app/src-tauri/tests/fixtures/hinario-conversor.json
-      - name: Gera o exemplo e os pacotes natal e tradicionais em pasta temporária e confere o formato que o app lê
+      - name: Gera o exemplo e os pacotes natal, tradicionais e civicos em pasta temporária e confere o formato que o app lê
         run: |
           py="$RUNNER_TEMP/venv/bin/python"
           "$py" tools/gerar-exemplo.py --saida "$RUNNER_TEMP/exemplo" --partituras --aplicar
           "$py" tools/gerar-exemplo.py --fontes fontes/natal --saida "$RUNNER_TEMP/natal" --id natal --nome "Natal" --partituras --aplicar
           "$py" tools/gerar-exemplo.py --fontes fontes/tradicionais --saida "$RUNNER_TEMP/tradicionais" --id tradicionais --nome "Hinos tradicionais" --partituras --aplicar
-          "$py" tools/validar-hinario.py "$RUNNER_TEMP/exemplo/hinario.json" "$RUNNER_TEMP/natal/hinario.json" "$RUNNER_TEMP/tradicionais/hinario.json"
+          "$py" tools/gerar-exemplo.py --fontes fontes/civicos --saida "$RUNNER_TEMP/civicos" --id civicos --nome "Hinos cívicos" --partituras --aplicar
+          "$py" tools/validar-hinario.py "$RUNNER_TEMP/exemplo/hinario.json" "$RUNNER_TEMP/natal/hinario.json" "$RUNNER_TEMP/tradicionais/hinario.json" "$RUNNER_TEMP/civicos/hinario.json"
           test "$(ls "$RUNNER_TEMP/exemplo/partituras" | wc -l)" -eq 10
           # duas partituras (retrato e paisagem) por hino, qualquer que seja o número de hinos do pacote
-          for p in natal tradicionais; do
+          for p in natal tradicionais civicos; do
             n=$("$py" -c "import json,sys; print(len(json.load(open(sys.argv[1]))['hinos']))" "$RUNNER_TEMP/$p/hinario.json")
             test "$(ls "$RUNNER_TEMP/$p/partituras" | wc -l)" -eq "$((2 * n))"
           done
