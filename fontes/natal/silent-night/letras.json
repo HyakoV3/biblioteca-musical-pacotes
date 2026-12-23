@@ -15,6 +15,13 @@
       },
       "letrista": "Joseph Mohr (1818)",
       "compositor": "Franz Xaver Gruber (1818)",
+      "creditos": {
+        "letra": "Joseph Mohr (1792-1848), 1818",
+        "musica": "Franz Xaver Gruber (1787-1863), melodia de 1818",
+        "edicao": "Concordia Publishing House, St. Louis, 1908, hino 42; harmonização sem autor creditado (transcrição do projeto)",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "silent-night.ly",
       "vozes_ly": [
         "Soprano",

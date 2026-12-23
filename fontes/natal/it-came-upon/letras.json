@@ -14,6 +14,13 @@
       },
       "letrista": "Edmund Hamilton Sears (1849)",
       "compositor": "Richard Storrs Willis (1850)",
+      "creditos": {
+        "letra": "Edmund Hamilton Sears (1810-1876), 1849",
+        "musica": "Richard Storrs Willis (1819-1900), Carol, 1850",
+        "edicao": "The Hymnal of the Reformed Church, Filadélfia, 1920, hino 122; harmonização sem autor creditado",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "carol.ly",
       "vozes_ly": [
         "Soprano",

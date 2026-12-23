@@ -14,6 +14,13 @@
       },
       "letrista": "James Montgomery (1816)",
       "compositor": "Henry Thomas Smart (1867)",
+      "creditos": {
+        "letra": "James Montgomery (1771-1854), 1816",
+        "musica": "Henry Thomas Smart (1813-1879), Regent Square, 1866",
+        "edicao": "Psalms and Hymns for Divine Worship, Londres, 1867 (citada, não aberta); conferência parcial com a edição de 1920",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "regent_square.ly",
       "vozes_ly": [
         "Soprano",

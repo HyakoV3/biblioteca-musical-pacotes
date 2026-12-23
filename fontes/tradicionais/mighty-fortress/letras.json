@@ -13,6 +13,14 @@
    },
    "letrista": "Martin Luther (1529); tradução inglesa de Frederic H. Hedge (1853)",
    "compositor": "Martin Luther (melodia atribuída, c. 1529)",
+   "creditos": {
+     "letra": "Martin Luther (1483-1546), 1529",
+     "traducao": "Frederic Henry Hedge (1805-1890), 1853",
+     "musica": "Martin Luther, melodia atribuída, c. 1529",
+     "edicao": "Letra: Hymns for the Church of Christ, Boston, 1853; música: Mutopia Project, digitação de 2008, harmonização sem autor creditado",
+     "licenca": "Domínio público",
+     "risco": "medio"
+   },
    "ly": "ein_feste_burg.ly",
    "vozes_ly": [
     "Soprano",

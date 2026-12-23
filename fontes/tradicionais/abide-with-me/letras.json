@@ -14,6 +14,13 @@
       },
       "letrista": "Henry Francis Lyte (1847)",
       "compositor": "William Henry Monk (1861)",
+      "creditos": {
+        "letra": "Henry Francis Lyte (1793-1847), 1847",
+        "musica": "William Henry Monk (1823-1889), Eventide, 1861",
+        "edicao": "Hymns Ancient and Modern, ed. W. H. Monk, Londres, Novello, 1861, hino 14; harmonização sem autor creditado",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "eventide.ly",
       "vozes_ly": [
         "Soprano",

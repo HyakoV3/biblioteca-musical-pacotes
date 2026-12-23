@@ -14,6 +14,13 @@
       },
       "letrista": "William Chatterton Dix (1865)",
       "compositor": "Melodia tradicional inglesa \"Greensleeves\" (séc. XVI)",
+      "creditos": {
+        "letra": "William Chatterton Dix (1837-1898), 1865",
+        "musica": "Greensleeves, melodia tradicional inglesa anônima (séc. XVI)",
+        "edicao": "The Sunday School Hymnal and Service Book, Medford, 1878, Carol 9; harmonização não achada em edição datada",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "greensleeves.ly",
       "vozes_ly": [
         "Soprano",

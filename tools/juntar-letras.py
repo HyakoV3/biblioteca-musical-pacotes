@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Junta os fragmentos fontes/<pacote>/<hino>/letras.json no letras.json único do pacote (fontes/<pacote>/letras.json).
 
+Se existir fontes/<pacote>/pacote.json (campos do pacote extra: `faixaInicio` e `licenca`, ver tools/exemplo/procedencia.py), eles entram no cabeçalho `hinario`.
 Cada pasta de hino traz um fragmento (o formato do gerador de pacotes, com um hino cada). Esta etapa os ordena pelo número do hino e prefixa
 o caminho do `.ly` com a pasta do hino, para o gerador achar tudo a partir de fontes/<pacote>/.
 
@@ -32,6 +33,9 @@ def juntar(pasta: Path) -> dict:
             hinos.append({**h, "ly": f"{frag.parent.name}/{h['ly']}"})
     if hinario is None:
         raise SystemExit(f"nenhum fragmento em {pasta}/*/letras.json")
+    extra = pasta / "pacote.json"
+    if extra.is_file():
+        hinario = {**hinario, **json.loads(extra.read_text(encoding="utf-8"))}
     hinos.sort(key=lambda h: h["numero"])
     numeros = [h["numero"] for h in hinos]
     if numeros != list(range(1, len(numeros) + 1)):

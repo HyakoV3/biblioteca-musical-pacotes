@@ -14,6 +14,14 @@
    },
    "letrista": "Frederick Oakeley (tradução de 1841, revista; do latim anônimo)",
    "compositor": "John Francis Wade (música atribuída, c. 1743)",
+   "creditos": {
+     "letra": "Anônimo, em latim",
+     "traducao": "Frederick Oakeley (1802-1880), tradução de 1841, revista em 1852",
+     "musica": "John Francis Wade (c. 1711-1786), melodia atribuída, c. 1743",
+     "edicao": "The Hymnal, Protestant Episcopal Church, Nova York, 1916, hino 72; harmonização sem autor creditado",
+     "licenca": "Domínio público",
+     "risco": "medio"
+   },
    "ly": "adeste_fideles.ly",
    "vozes_ly": [
     "Soprano",
