@@ -135,6 +135,256 @@
      "His king- dom is for- ev- _ _ er."
     ]
    ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Nearer, My God, to Thee",
+   "titulos": {
+    "pt": "Mais perto de ti, meu Deus",
+    "es": "Más cerca de ti, Dios mío"
+   },
+   "letrista": "Sarah Flower Adams (1841)",
+   "compositor": "Lowell Mason (Bethany, 1856)",
+   "creditos": {
+    "letra": "Sarah Flower Adams (1805-1848), 1841",
+    "musica": "Lowell Mason (1792-1872), Bethany, 1856",
+    "edicao": "The Sabbath Hymn and Tune Book, ed. Lowell Mason, Nova York, Mason Brothers, 1859, hino 989; transcrição do projeto, harmonização de Mason",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "nearer-my-god-to-thee/nearer-my-god-to-thee.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 72,
+   "estrofes": [
+    [
+     "Near- er, my God, to thee,",
+     "Near- er to thee:",
+     "Ev'n though it be a cross",
+     "That _ rais- eth me,",
+     "Still all my song shall be,",
+     "Near- er, my God, to thee,",
+     "Near- er, my God, to thee,",
+     "Near- _ er to thee."
+    ],
+    [
+     "Though like a wan- der- er,",
+     "Day- light all gone,",
+     "Dark- ness be o- ver me,",
+     "My _ rest a stone,",
+     "Yet in my dreams, I'd be,",
+     "Near- er, my God, to thee,",
+     "Near- er, my God, to thee,",
+     "Near- _ er to thee."
+    ],
+    [
+     "There let the way ap- pear",
+     "Steps up to heav'n;",
+     "All that thou send- est me",
+     "In mer- cy giv- en,",
+     "An- gels to beck- on me,",
+     "Near- er, my God, to thee,",
+     "Near- er, my God, to thee,",
+     "Near- _ er to thee."
+    ],
+    [
+     "Then with my wak- ing thoughts,",
+     "Bright with thy praise,",
+     "Out of my sto- ny griefs,",
+     "Beth- _ el I'll raise;",
+     "So by my woes to be,",
+     "Near- er, my God, to thee,",
+     "Near- er, my God, to thee,",
+     "Near- _ er to thee."
+    ],
+    [
+     "Or if on joy- ful wing,",
+     "Cleav- ing the sky,",
+     "Sun, moon, and stars for- got,",
+     "Up- _ ward I fly,",
+     "Still all my song shall be,",
+     "Near- er, my God, to thee,",
+     "Near- er, my God, to thee,",
+     "Near- _ er to thee."
+    ]
+   ]
+  },
+  {
+   "numero": 4,
+   "titulo": "Blessed Assurance",
+   "titulos": {
+    "pt": "Bendita certeza",
+    "es": "Bendita seguridad"
+   },
+   "letrista": "Fanny J. Crosby (1873)",
+   "compositor": "Phoebe P. Knapp (1873)",
+   "creditos": {
+    "letra": "Fanny J. Crosby (1820-1915), 1873",
+    "musica": "Phoebe P. Knapp (1839-1908), 1873",
+    "edicao": "The Lesser Hymnal, Nova York, Nelson & Phillips, 1875, hino 323; harmonização conferida só em estrutura",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "blessed-assurance/blessed_assurance.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 100,
+   "estrofes": [
+    [
+     "Bless- ed as- sur- ance, Je- sus is mine!",
+     "O what a fore- taste of glo- ry di- vine!",
+     "Heir of sal- va- tion, pur- chased of God,",
+     "Born of His Spi- rit, washed in His blood.",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long;",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long."
+    ],
+    [
+     "Per- fect sub- mis- sion, per- fect de- light,",
+     "Vis- ions of rap- ture now burst on my sight;",
+     "An- gels de- scend- ing bring from a- bove",
+     "E- choes of mer- cy, whis- pers of love.",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long;",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long."
+    ],
+    [
+     "Per- fect sub- mis- sion, all is at rest,",
+     "I in my Sa- vior am hap- py and blest,",
+     "Watch- ing and wait- ing, look- ing a- bove,",
+     "Filled with His good- ness, lost in His love.",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long;",
+     "This is my sto- ry, this is my song,",
+     "Prais- ing my Sa- vior, all the day long."
+    ]
+   ]
+  },
+  {
+   "numero": 5,
+   "titulo": "It Is Well With My Soul",
+   "titulos": {
+    "pt": "Está bem com a minha alma",
+    "es": "Estoy bien con mi alma"
+   },
+   "letrista": "Horatio G. Spafford (1873)",
+   "compositor": "Philip P. Bliss (Ville du Havre, 1876)",
+   "creditos": {
+    "letra": "Horatio G. Spafford (1828-1888), 1873",
+    "musica": "Philip P. Bliss (1838-1876), Ville du Havre, 1876",
+    "edicao": "The Evangelical Hymnal, Cleveland, Board of Publication of the Evangelical Church, 1921, hino 208 (aviso de 1918 na página); transcrição do projeto",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "it-is-well/it-is-well.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 88,
+   "estrofes": [
+    [
+     "When peace, like a ri- ver, at- ten- _ deth my way,",
+     "When sor- rows like sea bil- lows roll;",
+     "What- ev- er my lot, Thou hast taught me to say,",
+     "It is well, it is well, with my soul.",
+     "It is well, with my soul,",
+     "It is well, it is well with my soul."
+    ],
+    [
+     "Though Sa- tan should buf- fet, though tri- _ als should come,",
+     "Let this blest as- sur- ance con- trol,",
+     "That Christ hath re- gard- ed my help- less es- tate,",
+     "And hath shed His own blood for my soul.",
+     "It is well, with my soul,",
+     "It is well, it is well with my soul."
+    ],
+    [
+     "My sin, oh, the bliss of this glo- _ ri- ous thought!",
+     "My sin, not in part but the whole,",
+     "Is nailed to the cross, and I bear it no more,",
+     "Praise the Lord, praise the Lord, O my soul!",
+     "It is well, with my soul,",
+     "It is well, it is well with my soul."
+    ],
+    [
+     "And, Lord, haste the day when the faith _ shall be sight,",
+     "The clouds be rolled back as a scroll;",
+     "The trump shall re- sound, and the Lord shall de- scend,",
+     "E- ven so, it is well with my soul.",
+     "It is well, with my soul,",
+     "It is well, it is well with my soul."
+    ]
+   ]
+  },
+  {
+   "numero": 6,
+   "titulo": "Come, Thou Fount of Every Blessing",
+   "titulos": {
+    "pt": "Vem, Tu, fonte de toda bênção",
+    "es": "Ven, Tú, fuente de toda bendición"
+   },
+   "letrista": "Robert Robinson (1758)",
+   "compositor": "John Wyeth (1813); melodia \"Nettleton\"",
+   "creditos": {
+    "letra": "Robert Robinson (1735-1790), 1758",
+    "musica": "Melodia Nettleton, John Wyeth (1770-1858), 1813; atribuída a Asahel Nettleton (1783-1844)",
+    "edicao": "The Evangelical Hymnal, Cleveland, Board of Publication of the Evangelical Church, 1921, hino 256; transcrição do projeto",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "come-thou-fount/come-thou-fount.ly",
+   "vozes_ly": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "andamento": 90,
+   "estrofes": [
+    [
+     "Come, Thou Fount of ev- ery bless- ing,",
+     "Tune my heart to sing Thy grace;",
+     "Streams of mer- cy, ne- ver ceas- ing,",
+     "Call for songs of loud- est praise.",
+     "Teach me _ some me- lo- dious son- _ net,",
+     "Sung by _ fla- ming tongues a- bove;",
+     "Praise the mount! I'm fixed u- pon it,",
+     "Mount of Thy re- deem- ing love."
+    ],
+    [
+     "Here I raise mine Eb- e- ne- zer;",
+     "Hith- er by Thy help I'm come;",
+     "And I hope, by Thy good pleas- ure,",
+     "Safe- ly to ar- rive at home.",
+     "Je- sus _ sought me when a stran- _ ger,",
+     "Wand'- ring _ from the fold of God;",
+     "He, to res- cue me from dan- ger,",
+     "In- ter- posed His pre- cious blood."
+    ],
+    [
+     "O to grace how great a debt- or",
+     "Dai- ly I'm con- strained to be!",
+     "Let Thy good- ness, like a fet- ter,",
+     "Bind my wand'- ring heart to Thee.",
+     "Prone to _ wan- der, Lord, I feel _ it;",
+     "Prone to _ leave the God I love;",
+     "Here's my heart; O take and seal it,",
+     "Seal it for Thy courts a- bove."
+    ]
+   ]
   }
  ]
 }

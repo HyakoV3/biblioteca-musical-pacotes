@@ -1,0 +1,66 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 4,
+      "titulo": "Blessed Assurance",
+      "titulos": {
+        "pt": "Bendita certeza",
+        "es": "Bendita seguridad"
+      },
+      "letrista": "Fanny J. Crosby (1873)",
+      "compositor": "Phoebe P. Knapp (1873)",
+      "creditos": {
+        "letra": "Fanny J. Crosby (1820-1915), 1873",
+        "musica": "Phoebe P. Knapp (1839-1908), 1873",
+        "edicao": "The Lesser Hymnal, Nova York, Nelson & Phillips, 1875, hino 323; harmonização conferida só em estrutura",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
+      "ly": "blessed_assurance.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 100,
+      "estrofes": [
+        [
+          "Bless- ed as- sur- ance, Je- sus is mine!",
+          "O what a fore- taste of glo- ry di- vine!",
+          "Heir of sal- va- tion, pur- chased of God,",
+          "Born of His Spi- rit, washed in His blood.",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long;",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long."
+        ],
+        [
+          "Per- fect sub- mis- sion, per- fect de- light,",
+          "Vis- ions of rap- ture now burst on my sight;",
+          "An- gels de- scend- ing bring from a- bove",
+          "E- choes of mer- cy, whis- pers of love.",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long;",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long."
+        ],
+        [
+          "Per- fect sub- mis- sion, all is at rest,",
+          "I in my Sa- vior am hap- py and blest,",
+          "Watch- ing and wait- ing, look- ing a- bove,",
+          "Filled with His good- ness, lost in His love.",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long;",
+          "This is my sto- ry, this is my song,",
+          "Prais- ing my Sa- vior, all the day long."
+        ]
+      ]
+    }
+  ]
+}

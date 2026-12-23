@@ -1,0 +1,68 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 5,
+      "titulo": "It Is Well With My Soul",
+      "titulos": {
+        "pt": "Está bem com a minha alma",
+        "es": "Estoy bien con mi alma"
+      },
+      "letrista": "Horatio G. Spafford (1873)",
+      "compositor": "Philip P. Bliss (Ville du Havre, 1876)",
+      "creditos": {
+        "letra": "Horatio G. Spafford (1828-1888), 1873",
+        "musica": "Philip P. Bliss (1838-1876), Ville du Havre, 1876",
+        "edicao": "The Evangelical Hymnal, Cleveland, Board of Publication of the Evangelical Church, 1921, hino 208 (aviso de 1918 na página); transcrição do projeto",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
+      "ly": "it-is-well.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 88,
+      "estrofes": [
+        [
+          "When peace, like a ri- ver, at- ten- _ deth my way,",
+          "When sor- rows like sea bil- lows roll;",
+          "What- ev- er my lot, Thou hast taught me to say,",
+          "It is well, it is well, with my soul.",
+          "It is well, with my soul,",
+          "It is well, it is well with my soul."
+        ],
+        [
+          "Though Sa- tan should buf- fet, though tri- _ als should come,",
+          "Let this blest as- sur- ance con- trol,",
+          "That Christ hath re- gard- ed my help- less es- tate,",
+          "And hath shed His own blood for my soul.",
+          "It is well, with my soul,",
+          "It is well, it is well with my soul."
+        ],
+        [
+          "My sin, oh, the bliss of this glo- _ ri- ous thought!",
+          "My sin, not in part but the whole,",
+          "Is nailed to the cross, and I bear it no more,",
+          "Praise the Lord, praise the Lord, O my soul!",
+          "It is well, with my soul,",
+          "It is well, it is well with my soul."
+        ],
+        [
+          "And, Lord, haste the day when the faith _ shall be sight,",
+          "The clouds be rolled back as a scroll;",
+          "The trump shall re- sound, and the Lord shall de- scend,",
+          "E- ven so, it is well with my soul.",
+          "It is well, with my soul,",
+          "It is well, it is well with my soul."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 6,
+      "titulo": "Come, Thou Fount of Every Blessing",
+      "titulos": {
+        "pt": "Vem, Tu, fonte de toda bênção",
+        "es": "Ven, Tú, fuente de toda bendición"
+      },
+      "letrista": "Robert Robinson (1758)",
+      "compositor": "John Wyeth (1813); melodia \"Nettleton\"",
+      "creditos": {
+        "letra": "Robert Robinson (1735-1790), 1758",
+        "musica": "Melodia Nettleton, John Wyeth (1770-1858), 1813; atribuída a Asahel Nettleton (1783-1844)",
+        "edicao": "The Evangelical Hymnal, Cleveland, Board of Publication of the Evangelical Church, 1921, hino 256; transcrição do projeto",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
+      "ly": "come-thou-fount.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 90,
+      "estrofes": [
+        [
+          "Come, Thou Fount of ev- ery bless- ing,",
+          "Tune my heart to sing Thy grace;",
+          "Streams of mer- cy, ne- ver ceas- ing,",
+          "Call for songs of loud- est praise.",
+          "Teach me _ some me- lo- dious son- _ net,",
+          "Sung by _ fla- ming tongues a- bove;",
+          "Praise the mount! I'm fixed u- pon it,",
+          "Mount of Thy re- deem- ing love."
+        ],
+        [
+          "Here I raise mine Eb- e- ne- zer;",
+          "Hith- er by Thy help I'm come;",
+          "And I hope, by Thy good pleas- ure,",
+          "Safe- ly to ar- rive at home.",
+          "Je- sus _ sought me when a stran- _ ger,",
+          "Wand'- ring _ from the fold of God;",
+          "He, to res- cue me from dan- ger,",
+          "In- ter- posed His pre- cious blood."
+        ],
+        [
+          "O to grace how great a debt- or",
+          "Dai- ly I'm con- strained to be!",
+          "Let Thy good- ness, like a fet- ter,",
+          "Bind my wand'- ring heart to Thee.",
+          "Prone to _ wan- der, Lord, I feel _ it;",
+          "Prone to _ leave the God I love;",
+          "Here's my heart; O take and seal it,",
+          "Seal it for Thy courts a- bove."
+        ]
+      ]
+    }
+  ]
+}
