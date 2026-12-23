@@ -70,3 +70,61 @@ Se um release com o mesmo nome já existe, **pare**: o conteúdo mudou, então o
 ## 6. Atualizar o pacote de exemplo do app
 
 O app guarda só o resultado pronto. Gere `saida/exemplo/` (`python3 tools/gerar-exemplo.py --partituras --aplicar`, ver `docs/pacote-de-exemplo.md`), copie `hinario.json` e `partituras/` para `src-tauri/exemplo/` do app e abra a PR lá.
+
+## 7. Pacote extra de hinos (`natal`, `tradicionais`...)
+
+> **A PUBLICAÇÃO exige ordem do usuário e uma versão do app que traga a função de pacotes extras** (hoje a `main` do app é 1.3.2, que **não** a tem; o `appMinimo` do item sai `1.3.3`, a próxima versão, e se a versão for outra use `--app-minimo-extras`). Sem as duas coisas, pare no passo 7.4: gerar e conferir é seguro e não publica nada.
+
+Um pacote extra **soma** ao conteúdo do app (docs/FORMATO.md do app, "Pacotes extras de hinos"). Cada `id` tem um **bloco de 999 números, reservado e nunca reaproveitado** por outro `id`:
+
+| `id` | nome | faixa | fontes |
+|---|---|---|---|
+| `tradicionais` | Hinos tradicionais | 1001 a 1999 | `fontes/tradicionais/` |
+| `natal` | Natal | 2001 a 2999 | `fontes/natal/` |
+
+O próximo pacote usa `3001 a 3999`, e assim por diante (`k*1000 + 1` a `k*1000 + 999`; os ids `exemplo` e `principal` são reservados).
+
+### 7.1 Regra de numeração (determinística)
+
+Os fragmentos `fontes/<pacote>/<hino>/letras.json` guardam o número **local** (1..N, sem falta nem repetição: `tools/juntar-letras.py` confere). O arquivo `fontes/<pacote>/pacote.json` traz `faixaInicio` (o 1º número do bloco) e `licenca` (texto do pacote, até 300 caracteres); `juntar-letras.py` os põe no cabeçalho `hinario` do `letras.json` único. O gerador soma o deslocamento: o hino local `n` sai com o número `faixaInicio + n - 1` (o 3º hino de `natal` é o 2003), grava `hinario.faixa = [faixaInicio, faixaInicio + 998]` e nomeia as partituras com o número da faixa (`partituras/hino-2003.svg`). `--faixa-inicio N` no `gerar-exemplo.py` vale mais que o `pacote.json`. Como o número é a chave de gravações, favoritos e partituras no app, **nunca renumere um hino já publicado**: hino novo entra no fim (próximo local), e um removido deixa o buraco.
+
+### 7.2 Créditos por hino (no fragmento)
+
+Cada fragmento traz `creditos` (validado pelo gerador, `tools/exemplo/procedencia.py`): `letra`, `musica`, `traducao` e `edicao` (até 200 caracteres), `licenca` (até 80) e `risco` (`baixo`, `medio`, `alto`). Preencha a partir da `ficha.md`; **não invente**: dado que a ficha não traz fica ausente. Risco B da ficha vira `medio`, salvo se a ficha disser outra coisa.
+
+### 7.3 Gerar (nada é publicado)
+
+```sh
+python3 tools/juntar-letras.py --pacote natal --aplicar        # idem tradicionais; sem --aplicar só simula
+python3 tools/gerar-pacote-extra.py natal --saida /tmp/natal --aplicar
+```
+
+Isso gera `hinario.json` e os SVG (retrato e paisagem) em `/tmp/natal`, valida com `tools/validar-hinario.py`, confere que hinos e SVG estão dentro da faixa e escreve em `/tmp/natal/publicar/`: `hinario-natal-<sha8>.json`, `partituras-natal-<sha8>.zip` (reproduzível a partir dos SVG, tom Dó; os SVG levam ids do Verovio que mudam a cada geração, então **o zip muda a cada geração: publique o mesmo que você calculou, nunca regere depois**) e `natal.item.json` (o item de `pacotes[]` sem endereço, com `bytes` e `sha256` dos dois arquivos). Para conferir com o leitor real do app antes de publicar:
+
+```sh
+BM_AMOSTRA_EXTRA=/tmp/natal/hinario.json cargo test --manifest-path ../biblioteca-musical/src-tauri/Cargo.toml -- --ignored pacote_extra_real_e_aceito
+```
+
+### 7.4 Montar e conferir o índice (ainda local)
+
+```sh
+python3 tools/montar-indice.py --lib ../biblioteca-musical/src/lib \
+  --pacote-extra /tmp/natal/publicar/natal.item.json --pacote-extra /tmp/tradicionais/publicar/tradicionais.item.json \
+  --app-minimo-extras 1.3.3 --saida /tmp/indice.json --aplicar
+python3 tools/verificar-manifestos.py --lib ../biblioteca-musical/src/lib --indice /tmp/indice.json
+```
+
+O índice junta os manifestos da `main` do app e os dois pacotes (inclua **todos** os pacotes extras publicados: o `indice.json` novo substitui o anterior). O endereço de cada pacote é o do release `<id>-<sha8 do hinário>`.
+
+### 7.5 Publicar (SÓ com ordem do usuário e o app com a função)
+
+1. Crie o release de cada pacote, com o hinário e as partituras (`<sha8>` = os 8 primeiros caracteres do SHA-256 do `hinario.json`; **nome novo, nunca altere o asset de um release existente**):
+
+```sh
+gh release create natal-<sha8> /tmp/natal/publicar/hinario-natal-<sha8>.json /tmp/natal/publicar/partituras-natal-<sha8z>.zip \
+  --repo HyakoV3/biblioteca-musical-pacotes --title "Natal (<sha8>)" --notes "SHA-256 do hinário: <sha256 completo>"
+```
+
+2. Baixe de volta e confira com `python3 tools/verificar-manifestos.py --lib ../biblioteca-musical/src/lib --indice /tmp/indice.json --rede` (compara tamanho e SHA-256 de cada arquivo publicado).
+3. Só então atualize o índice, **sem tocar nos outros assets**: `gh release upload indice /tmp/indice.json --clobber --repo HyakoV3/biblioteca-musical-pacotes`. É o único passo que muda o que os apps veem; o `indice` já existente é o único release cujo asset se troca, e o índice anterior deve ser guardado para voltar atrás.
+4. Os releases `hinario-*`, `partituras-*` e os de outros pacotes **não são alterados**.
