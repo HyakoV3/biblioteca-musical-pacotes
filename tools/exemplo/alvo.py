@@ -8,6 +8,7 @@ from pathlib import Path
 
 from .lilypond import ErroFonte
 from .montagem import preparar
+from .procedencia import com_faixa
 from .saida import desenhar, entrada_mscx, esvaziar, regravar_svg
 
 Textos = dict[str, str]  # caminho relativo a `trabalho` -> texto
@@ -20,6 +21,7 @@ class Alvo:
     saida: Path  # pasta do pacote: hinario.json, partituras/ e fontes/ (intermediários)
     id: str | None = None  # troca o hinario.id do letras.json
     nome: str | None = None  # troca o hinario.nome do letras.json
+    faixa_inicio: int | None = None  # 1º número do bloco do pacote extra (k*1000 + 1); vale mais que `hinario.faixaInicio` do letras.json
 
     @property
     def trabalho(self) -> Path:
@@ -34,10 +36,10 @@ class Alvo:
         return self.saida / "partituras"
 
     def dados(self) -> dict:
-        """O letras.json das fontes, validado, com `--id` e `--nome` no lugar do cabeçalho do hinário."""
+        """O letras.json das fontes, validado, com `--id` e `--nome` no lugar do cabeçalho do hinário e os números na faixa (pacote extra)."""
         d = _ler_letras(self.fontes / "letras.json")
         trocas = {k: v for k, v in (("id", self.id), ("nome", self.nome)) if v is not None}
-        return {**d, "hinario": {**d["hinario"], **trocas}}
+        return com_faixa({**d, "hinario": {**d["hinario"], **trocas}}, self.faixa_inicio)
 
     def textos(self, dados: dict) -> Textos:
         """Caminho (relativo a `trabalho`) -> texto de cada .mscx e .musicxml."""

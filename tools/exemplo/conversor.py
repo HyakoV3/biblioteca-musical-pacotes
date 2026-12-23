@@ -7,6 +7,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+from .procedencia import com_procedencia
 from .saida import RAIZ, com_titulos, formatar
 
 
@@ -36,4 +37,4 @@ def converter(dados: dict, fontes: Path) -> str | None:
     if texto and texto != "sem avisos":
         print("avisos do conversor (o exemplo tem de sair limpo):\n" + texto, file=sys.stderr)
         return None
-    return formatar(com_titulos(json.loads(saida), dados))
+    return formatar(com_procedencia(com_titulos(json.loads(saida), dados), dados))
