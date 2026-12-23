@@ -1,6 +1,6 @@
-# Ficha: It Is Well With My Soul (Ville du Havre), hino 5 do pacote "Hinos tradicionais"
+# Ficha: It Is Well With My Soul (Ville du Havre), hino do pacote "Hinos tradicionais"
 
-Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-23. Não é parecer jurídico. **Em inglês.**
+**FORA DO PACOTE (2026-12-23): esta pasta está em `fontes/tradicionais/_pendentes/`, que o `juntar-letras.py` não lê; o hino não entra no `letras.json` nem no primeiro pacote `tradicionais`, porque a prova da harmonização (página de 1921 com "Copyright 1918, The John Church Co.") não veio. Para devolvê-lo: provar, `git mv` de volta para `fontes/tradicionais/it-is-well/`, pôr o `numero` no fim da fila (o próximo local livre, nunca reaproveitar número publicado) e rodar `tools/juntar-letras.py --pacote tradicionais --aplicar`.** Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-23. Não é parecer jurídico. **Em inglês.**
 
 ## Risco: B (aceito pelo responsável em 2026-12-22), **o mais frágil do lote**
 
