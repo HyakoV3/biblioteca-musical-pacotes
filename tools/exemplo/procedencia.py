@@ -7,6 +7,7 @@ Regras (as mesmas do leitor do app, `src-tauri/src/hinario/`):
   (`tradicionais` = 1001). O hino de número local `n` (1..N nos fragmentos) sai com o número `faixaInicio + n - 1`, e o `hinario.faixa` sai
   `[faixaInicio, faixaInicio + 998]` (o bloco inteiro, que nunca é reaproveitado por outro `id`). São no máximo 999 hinos.
 - `hinario.licenca`: texto de até 300 caracteres.
+- `hinario.numerado`: opcional, booleano (`false` = o app não mostra o número dos hinos do pacote); vem do `pacote.json` do pacote e vai para o hinario.json como está. Ausente, nada muda.
 - `creditos` (por hino): `letra`, `musica`, `traducao`, `edicao` (até 200 caracteres cada), `licenca` (até 80) e `risco` (baixo, medio, alto).
   Campo ausente fica ausente: nada é inventado.
 """
@@ -61,6 +62,8 @@ def com_faixa(dados: dict, inicio: int | None) -> dict:
     cabecalho = {k: v for k, v in dados["hinario"].items() if k != "faixaInicio"}
     if "licenca" in cabecalho:
         validar_licenca(cabecalho["licenca"])
+    if "numerado" in cabecalho and not isinstance(cabecalho["numerado"], bool):
+        raise ErroFonte(f"hinario.numerado: precisa ser true ou false, achei {cabecalho['numerado']!r}")
     for hino in dados["hinos"]:
         if "creditos" in hino:
             validar_creditos(hino["numero"], hino["creditos"])
@@ -76,8 +79,8 @@ def com_faixa(dados: dict, inicio: int | None) -> dict:
 
 
 def com_procedencia(h: dict, dados: dict) -> dict:
-    """Junta ao hinario.json do conversor o que o .mscx não carrega: `hinario.licenca`, `hinario.faixa` e o `creditos` de cada hino."""
-    cabecalho = {k: dados["hinario"][k] for k in ("licenca", "faixa") if k in dados["hinario"]}
+    """Junta ao hinario.json do conversor o que o .mscx não carrega: `hinario.licenca`, `hinario.faixa`, `hinario.numerado` e o `creditos` de cada hino."""
+    cabecalho = {k: dados["hinario"][k] for k in ("licenca", "faixa", "numerado") if k in dados["hinario"]}
     h["hinario"] = {**h["hinario"], **cabecalho}
     por_numero = {x["numero"]: x.get("creditos") for x in dados["hinos"]}
     for hino in h["hinos"]:

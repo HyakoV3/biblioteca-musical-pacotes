@@ -4,7 +4,8 @@
   "id": "tradicionais",
   "nome": "Hinos tradicionais",
   "faixaInicio": 1001,
-  "licenca": "Domínio público: letras, melodias e edições datadas anteriores a 1931 (Brasil: vida + 70 anos; EUA: publicado até 1930). As harmonizações sem autor creditado têm risco médio; veja os créditos de cada hino."
+  "licenca": "Domínio público: letras, melodias e edições datadas anteriores a 1931 (Brasil: vida + 70 anos; EUA: publicado até 1930). As harmonizações sem autor creditado têm risco médio; veja os créditos de cada hino.",
+  "numerado": false
  },
  "hinos": [
   {

@@ -90,6 +90,8 @@ Os fragmentos `fontes/<pacote>/<hino>/letras.json` guardam o número **local** (
 
 Hino que fica de fora até a prova chegar vai para `fontes/<pacote>/_pendentes/<hino>/` (`git mv`; o `juntar-letras.py` não lê essa pasta, a ficha continua conferida). Só antes da primeira publicação se fecha o buraco renumerando o fim da fila; depois, o número fica vago.
 
+`pacote.json` aceita também `numerado` (opcional, booleano): `false` pede ao app que não mostre o número dos hinos do pacote; o gerador o copia para `hinario.numerado` do hinario.json (muda o hash do hinário e do item do índice). Só publique pacotes com esse campo quando o app que os lê o conhecer.
+
 ### 7.2 Créditos por hino (no fragmento)
 
 Cada fragmento traz `creditos` (validado pelo gerador, `tools/exemplo/procedencia.py`): `letra`, `musica`, `traducao` e `edicao` (até 200 caracteres), `licenca` (até 80) e `risco` (`baixo`, `medio`, `alto`). Preencha a partir da `ficha.md`; **não invente**: dado que a ficha não traz fica ausente. Risco B da ficha vira `medio`, salvo se a ficha disser outra coisa.
