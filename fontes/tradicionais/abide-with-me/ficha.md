@@ -1,6 +1,6 @@
 # Abide With Me (Eventide): ficha de procedência e risco
 
-Hino número 2 do pacote "Hinos tradicionais" (id provisório `tradicionais`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
+Hino número 1 do pacote "Hinos tradicionais" (id `tradicionais`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
 
 **RISCO: B (aceito pelo usuário em 2026-12-22).** Autores mortos há mais de 70 anos e música e letra publicadas antes de 1931, mas a harmonização em quatro vozes do `.ly` não tem autor creditado e só foi conferida com a edição datada de forma parcial (ver "Edição datada").
 
@@ -10,7 +10,7 @@ Hino número 2 do pacote "Hinos tradicionais" (id provisório `tradicionais`), e
 |---|---|---|
 | `eventide.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `afaf42fad2e4ffdfd28ad1c2d26b59434b2a1b0bbfd7a1189cccabb602fd12da` |
 | (não copiado aqui) `Abide_With_Me-Eventide.abc` | Letra e conferência da música, do Open Hymnal | `283bad234d488c437f76748881efaf5a1ba9ff9f38a3e5a3b61c13777db0467a` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 2; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 1; `hinario.id` `tradicionais`) | |
 
 ## Autores
 

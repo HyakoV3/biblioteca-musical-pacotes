@@ -1,12 +1,12 @@
 {
   "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
   "hinario": {
-    "id": "tradicionais",
-    "nome": "Hinos tradicionais"
+    "id": "natal",
+    "nome": "Natal"
   },
   "hinos": [
     {
-      "numero": 8,
+      "numero": 6,
       "titulo": "What Child Is This?",
       "titulos": {
         "pt": "Que criança é esta?",

@@ -1,4 +1,4 @@
-# Ficha: O Little Town of Bethlehem (St. Louis), hino 6 do pacote "Hinos tradicionais"
+# Ficha: O Little Town of Bethlehem (St. Louis), hino 4 do pacote "Natal"
 
 Pasta própria para poder remover ou separar o hino depois. Nada daqui está publicado nem embutido no app. Pesquisa e conferência de 2026-12-22. Não é parecer jurídico.
 
@@ -15,7 +15,7 @@ Pasta própria para poder remover ou separar o hino depois. Nada daqui está pub
 | `st_louis.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `302611825c0733e76a878e8b1b4960b850ba3c21542c1fe4ba2a002160ee0d68` |
 | (não copiado aqui) `O_Little_Town_Of_Bethlehem-St_Louis.abc` | Só comparação e guia do alinhamento da letra, do Open Hymnal | `e1fb52c79a36ad34b405131949118e69fa26147ec2ffe519617b8f6925b35be9` |
 | (não copiada aqui) imagem da página de 1898 | Hino 76 | `bfabf337b95dd7378c6df7658e351eb75eaf409c6192259398fba247810e6ff2` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 6; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 4; `hinario.id` `natal`) | |
 
 ## Autores
 
@@ -50,5 +50,5 @@ Brasil: vida + 70 anos (Lei 9.610/98, art. 41): Brooks (1893) e Redner (1908) li
 ## Como gerar (só para conferir)
 
 ```sh
-python3 tools/gerar-exemplo.py --fontes fontes/tradicionais --saida <pasta fora do repositório> --id tradicionais --nome "Hinos tradicionais" --aplicar
+python3 tools/gerar-exemplo.py --fontes fontes/natal --saida <pasta fora do repositório> --id natal --nome "Natal" --aplicar
 ```

@@ -1,4 +1,4 @@
-# Ficha de prova: Adeste Fideles / O Come, All Ye Faithful (hino 3 do pacote "Hinos tradicionais")
+# Ficha de prova: Adeste Fideles / O Come, All Ye Faithful (hino 2 do pacote "Natal")
 
 Pesquisa e conferência de 2026-12-22. Não é parecer jurídico. Esta pasta é **removível ou separável** do pacote: tudo o que é desta obra (música, `letras.json` e esta ficha) está aqui.
 
@@ -52,7 +52,7 @@ Um agente anterior viu, e confirmei na leitura do `.ly`, que os dois **divergem*
 - **Pontuação e grafia:** as de 1916 ("heav’n", "giv’n", "Thee"; apóstrofo tipográfico, como nos outros hinos do pacote), com "Virgin’s womb" e "Lo! He abhors not". O início de cada verso está em maiúscula (o conversor só quebra a linha antes de maiúscula).
 - **Coro:** repetido em todas as estrofes (a música traz verso e coro numa só passagem); "Christ the Lord" / "Dominum" fecham a estrofe.
 - **Andamento:** 55 semínimas por minuto, o do `.mid` do Mutopia (o app deixa mudar).
-- **Gerador:** `python3 tools/gerar-exemplo.py --fontes fontes/tradicionais/adeste-fideles --saida <pasta temporária> --id tradicionais --nome "Hinos tradicionais"`; o `letras.json` desta pasta é um **fragmento** (hino `numero` 3; id provisório `tradicionais`), e uma etapa final monta o `letras.json` único do pacote.
+- **Gerador:** `python3 tools/gerar-exemplo.py --fontes fontes/natal/adeste-fideles --saida <pasta temporária> --id natal --nome "Natal"`; o `letras.json` desta pasta é um **fragmento** (hino `numero` 2; id provisório `tradicionais`), e uma etapa final monta o `letras.json` único do pacote.
 
 ## O que NÃO foi conferido
 

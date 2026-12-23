@@ -1,6 +1,6 @@
 # It Came Upon the Midnight Clear (Carol): ficha de procedência e risco
 
-Hino número 9 do pacote "Hinos tradicionais" (id provisório `tradicionais`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
+Hino número 7 do pacote "Natal" (id `natal`), em **inglês**. Pasta própria para poder remover ou separar a obra depois. Pesquisa de 2026-12-22. Não é parecer jurídico.
 
 **RISCO: B (aceito pelo usuário em 2026-12-22).** Letra de Sears (m. 1876) e música de Willis (m. 1900) estão livres; a harmonização em quatro vozes do `.ly` não tem autor creditado e a edição datada abaixo só foi conferida em parte.
 
@@ -10,7 +10,7 @@ Hino número 9 do pacote "Hinos tradicionais" (id provisório `tradicionais`), e
 |---|---|---|
 | `carol.ly` | Música (SATB, sem letra), do Mutopia Project, **sem alteração** | `721e2c5bf7efe5cd0038c5ad6e62bcf591be2af910c74d5aa2b2e672c7f256ed` |
 | (não copiado aqui) `It_Came_Upon_A_Midnight_Clear-Carol.abc` | Letra e conferência da música, do Open Hymnal | `96d412a50fb498174c0dc601fea81f1410022097780dd6808d08a9898a10f315` |
-| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 9; `hinario.id` provisório `tradicionais`) | |
+| `letras.json` | Fragmento no formato de `tools/gerar-exemplo.py` (hino `numero` 7; `hinario.id` `natal`) | |
 
 ## Autores
 

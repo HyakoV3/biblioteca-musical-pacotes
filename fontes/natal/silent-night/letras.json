@@ -1,8 +1,8 @@
 {
-  "_leia": "FRAGMENTO do letras.json do pacote de hinos tradicionais (id provisório `tradicionais`): traz só o hino número 1; os outros números virão de outras pastas e uma etapa final monta o letras.json único. Formato do tools/gerar-exemplo.py: cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas ligadas e notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial, conferida com a posição das palavras na página de 1908 (ver ficha.md). Procedência e risco: fontes/tradicionais/silent-night/ficha.md e docs/licencas-de-terceiros.md.",
+  "_leia": "FRAGMENTO do letras.json do pacote Natal (id `natal`): traz só o hino número 1; os outros números virão de outras pastas e uma etapa final monta o letras.json único. Formato do tools/gerar-exemplo.py: cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). Notas ligadas e notas sob um arco entre alturas diferentes já saem do cálculo. O alinhamento letra x nota é decisão editorial, conferida com a posição das palavras na página de 1908 (ver ficha.md). Procedência e risco: fontes/tradicionais/silent-night/ficha.md e docs/licencas-de-terceiros.md.",
   "hinario": {
-    "id": "tradicionais",
-    "nome": "Hinos tradicionais"
+    "id": "natal",
+    "nome": "Natal"
   },
   "hinos": [
     {

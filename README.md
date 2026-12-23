@@ -32,7 +32,7 @@ README.md                       este arquivo
 LICENSE-GeneralUser-GS.txt      licença do banco de sons
 requirements.txt                pytest, numpy e verovio (versão fixada) para os scripts e os testes
 rust-toolchain.toml             a versão do Rust do conversor e do CI
-fontes/<pacote>/<hino>/         fontes de domínio público com ficha de prova (fontes/tradicionais; fontes/exemplo é o pacote embutido no app; ver fontes/README.md)
+fontes/<pacote>/<hino>/         fontes de domínio público com ficha de prova (fontes/natal e fontes/tradicionais; fontes/exemplo é o pacote embutido no app; ver fontes/README.md)
 docs/                           dominio-publico/ e ideia-dominio-publico.md (pesquisa das fontes), pacote-do-hinario.md, pacote-de-partituras.md, pacote-de-sons.md, pacote-de-exemplo.md, correcoes-da-letra.md,
                                 como-gerar-e-publicar.md (passo a passo) e licencas-de-terceiros.md
 tools/                          scripts que geram, montam e conferem (simulam por padrão: só gravam com --aplicar)
@@ -59,7 +59,7 @@ Passo a passo em [`docs/como-gerar-e-publicar.md`](docs/como-gerar-e-publicar.md
 
 ## CI
 
-`.github/workflows/ci.yml` roda a cada PR em runner hospedado (`ubuntu-24.04`, só leitura, sem segredos): `pytest tools`, `cargo fmt/clippy/test` do conversor, a geração do exemplo e dos tradicionais com a validação do formato (`tools/validar-hinario.py`), a igualdade da fixture do conversor com a cópia que o app lê (`tools/conferir-fixture-do-app.py`), a forma dos manifestos do app e as regras de direitos e segredos. `manifestos.yml` (sob demanda e toda segunda) confere na rede, contra as releases, o tamanho e o SHA-256 que os manifestos do app declaram. Nenhum workflow publica ou altera release.
+`.github/workflows/ci.yml` roda a cada PR em runner hospedado (`ubuntu-24.04`, só leitura, sem segredos): `pytest tools`, `cargo fmt/clippy/test` do conversor, a geração do exemplo, do `natal` e dos `tradicionais` com a validação do formato (`tools/validar-hinario.py`), a igualdade da fixture do conversor com a cópia que o app lê (`tools/conferir-fixture-do-app.py`), a forma dos manifestos do app e as regras de direitos e segredos. `manifestos.yml` (sob demanda e toda segunda) confere na rede, contra as releases, o tamanho e o SHA-256 que os manifestos do app declaram. Nenhum workflow publica ou altera release.
 
 Testes locais: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/python -m pytest tools` (precisa do `cargo`, na versão de `rust-toolchain.toml`). Os scripts de timbre leem e gravam o checkout do app: aponte `BIBLIOTECA_APP` (padrão: a pasta irmã `biblioteca-musical`).
 

@@ -1,12 +1,12 @@
 {
   "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final junta os fragmentos de fontes/tradicionais/*/ no letras.json único. Cada marca é uma nota do soprano com sílaba ('sil-' continua a palavra). Procedência e riscos: ficha.md desta pasta.",
   "hinario": {
-    "id": "tradicionais",
-    "nome": "Hinos tradicionais"
+    "id": "natal",
+    "nome": "Natal"
   },
   "hinos": [
     {
-      "numero": 11,
+      "numero": 9,
       "titulo": "Away in a Manger",
       "titulos": {
         "pt": "Longe, num estábulo",
