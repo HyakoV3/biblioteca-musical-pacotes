@@ -1,0 +1,9 @@
+{
+ "id": "natal",
+ "nome": "Natal",
+ "faixa": [2001, 2999],
+ "hinos": 9,
+ "licenca": "Domínio público (ver os créditos de cada hino)",
+ "hinario": {"arquivo": "hinario-natal-568be949.json", "bytes": 67741, "sha256": "568be9491edf5b6c6706ed92c929d7b4f9b8bb14cfb671436eda097323134d74"},
+ "partituras": {"arquivo": "partituras-natal-5d9734e1.zip", "bytes": 296659, "sha256": "5d9734e1877b37bb4aaa4db43860300239ab8510786ec6d89c59d918735937cd"}
+}

@@ -7,6 +7,8 @@ pasta irmã `biblioteca-musical`):
 
   python3 tools/verificar-manifestos.py          confere a forma: endereço do release do repositório de pacotes (https, sem caracteres estranhos),
                                                  SHA-256 de 64 hex, tamanho positivo, o `<sha8>` do nome igual ao início do SHA-256 e os tons conhecidos
+  python3 tools/verificar-manifestos.py --indice saida/indice.json   confere também o `pacotes[]` (pacotes extras de hinos) de um indice.json: forma, faixa, nomes com sha8
+                                                 e, com --rede, baixa o hinário e as partituras de cada pacote extra
   python3 tools/verificar-manifestos.py --rede   além disso baixa cada pacote de hinário e de partituras e compara tamanho e SHA-256
                                                  (e, nos sons, o tamanho do zip); só leitura, mas usa a rede
 """
@@ -18,7 +20,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from manifestos_rede import conferir_rede, ler as _ler  # noqa: E402
+from manifestos_rede import conferir_rede, conferir_rede_extras, ler as _ler  # noqa: E402
+from pacotes_extras import erros_da_lista  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 LIB = Path(os.environ.get("BIBLIOTECA_APP") or RAIZ.parent / "biblioteca-musical") / "src" / "lib"
@@ -87,14 +90,23 @@ def conferir_forma(lib: Path) -> list[str]:
     return _erros_do_hinario(_ler(lib, "hinario")) + _erros_dos_tons(_ler(lib, "partituras")) + sons
 
 
+def _extras_do_indice(caminho: Path) -> list:
+    """O `pacotes[]` do indice.json (lista vazia se o índice não tem o campo, que é opcional)."""
+    indice = json.loads(caminho.read_text(encoding="utf-8"))
+    return indice.get("pacotes", []) if isinstance(indice, dict) else []
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--rede", action="store_true", help="baixa os pacotes e confere tamanho e SHA-256")
     ap.add_argument("--lib", type=Path, default=LIB, help="a pasta src/lib do app (padrão: $BIBLIOTECA_APP/src/lib ou ../biblioteca-musical/src/lib)")
+    ap.add_argument("--indice", type=Path, help="um indice.json: confere também o `pacotes[]` dos pacotes extras de hinos")
     a = ap.parse_args(argv)
     erros = conferir_forma(a.lib)
+    extras = _extras_do_indice(a.indice) if a.indice else []
+    erros += erros_da_lista(extras) if a.indice else []
     if a.rede and not erros:  # só baixa o que a forma já aceitou (endereço do release)
-        erros = conferir_rede(a.lib)
+        erros = conferir_rede(a.lib) + conferir_rede_extras(extras)
     print("\n".join(f"erro: {e}" for e in erros), file=sys.stderr, end="\n" * bool(erros))
     if not erros:
         print("manifestos em ordem")
