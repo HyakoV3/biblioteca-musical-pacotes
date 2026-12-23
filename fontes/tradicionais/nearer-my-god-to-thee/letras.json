@@ -1,0 +1,86 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): uma etapa final monta o letras.json único do pacote 'tradicionais' (tools/juntar-letras.py). Cada marca da letra é uma nota do soprano que leva sílaba: 'sil-' abre/continua a palavra, '_' é uma nota sem sílaba (a sílaba anterior segue nela). O alinhamento letra x nota é decisão editorial (ver ficha.md). Procedência e risco: ficha.md desta pasta e docs/licencas-de-terceiros.md. RISCO B (aceito pelo responsável em 2026-12-22).",
+  "hinario": {
+    "id": "tradicionais",
+    "nome": "Hinos tradicionais"
+  },
+  "hinos": [
+    {
+      "numero": 3,
+      "titulo": "Nearer, My God, to Thee",
+      "titulos": {
+        "pt": "Mais perto de ti, meu Deus",
+        "es": "Más cerca de ti, Dios mío"
+      },
+      "letrista": "Sarah Flower Adams (1841)",
+      "compositor": "Lowell Mason (Bethany, 1856)",
+      "creditos": {
+        "letra": "Sarah Flower Adams (1805-1848), 1841",
+        "musica": "Lowell Mason (1792-1872), Bethany, 1856",
+        "edicao": "The Sabbath Hymn and Tune Book, ed. Lowell Mason, Nova York, Mason Brothers, 1859, hino 989; transcrição do projeto, harmonização de Mason",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
+      "ly": "nearer-my-god-to-thee.ly",
+      "vozes_ly": [
+        "Soprano",
+        "Alto",
+        "Tenor",
+        "Bass"
+      ],
+      "andamento": 72,
+      "estrofes": [
+        [
+          "Near- er, my God, to thee,",
+          "Near- er to thee:",
+          "Ev'n though it be a cross",
+          "That _ rais- eth me,",
+          "Still all my song shall be,",
+          "Near- er, my God, to thee,",
+          "Near- er, my God, to thee,",
+          "Near- _ er to thee."
+        ],
+        [
+          "Though like a wan- der- er,",
+          "Day- light all gone,",
+          "Dark- ness be o- ver me,",
+          "My _ rest a stone,",
+          "Yet in my dreams, I'd be,",
+          "Near- er, my God, to thee,",
+          "Near- er, my God, to thee,",
+          "Near- _ er to thee."
+        ],
+        [
+          "There let the way ap- pear",
+          "Steps up to heav'n;",
+          "All that thou send- est me",
+          "In mer- cy giv- en,",
+          "An- gels to beck- on me,",
+          "Near- er, my God, to thee,",
+          "Near- er, my God, to thee,",
+          "Near- _ er to thee."
+        ],
+        [
+          "Then with my wak- ing thoughts,",
+          "Bright with thy praise,",
+          "Out of my sto- ny griefs,",
+          "Beth- _ el I'll raise;",
+          "So by my woes to be,",
+          "Near- er, my God, to thee,",
+          "Near- er, my God, to thee,",
+          "Near- _ er to thee."
+        ],
+        [
+          "Or if on joy- ful wing,",
+          "Cleav- ing the sky,",
+          "Sun, moon, and stars for- got,",
+          "Up- _ ward I fly,",
+          "Still all my song shall be,",
+          "Near- er, my God, to thee,",
+          "Near- er, my God, to thee,",
+          "Near- _ er to thee."
+        ]
+      ]
+    }
+  ]
+}
