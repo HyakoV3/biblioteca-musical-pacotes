@@ -14,6 +14,14 @@
       },
       "letrista": "John Mason Neale (tradução de 1851, rev. 1861; do latim anônimo)",
       "compositor": "Cantochão francês (séc. XV); harmonização da edição de 1917",
+      "creditos": {
+        "letra": "Antífonas latinas anônimas (séc. XI)",
+        "traducao": "John Mason Neale (1818-1866), 1851, revista em 1861",
+        "musica": "Cantochão francês anônimo (séc. XV)",
+        "edicao": "Common Service Book of the Lutheran Church, Filadélfia, 1917, hino 1; harmonização sem autor creditado",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "veni-emmanuel.ly",
       "vozes_ly": [
         "Soprano",

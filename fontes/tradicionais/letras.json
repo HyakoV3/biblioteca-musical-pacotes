@@ -2,7 +2,9 @@
  "_leia": "Gerado por tools/juntar-letras.py a partir de fontes/<pacote>/<hino>/letras.json (os fragmentos são a fonte de verdade: editar lá e regerar). O campo `ly` já traz a pasta do hino.",
  "hinario": {
   "id": "tradicionais",
-  "nome": "Hinos tradicionais"
+  "nome": "Hinos tradicionais",
+  "faixaInicio": 1001,
+  "licenca": "Domínio público: letras, melodias e edições datadas anteriores a 1931 (Brasil: vida + 70 anos; EUA: publicado até 1930). As harmonizações sem autor creditado têm risco médio; veja os créditos de cada hino."
  },
  "hinos": [
   {
@@ -14,6 +16,13 @@
    },
    "letrista": "Henry Francis Lyte (1847)",
    "compositor": "William Henry Monk (1861)",
+   "creditos": {
+    "letra": "Henry Francis Lyte (1793-1847), 1847",
+    "musica": "William Henry Monk (1823-1889), Eventide, 1861",
+    "edicao": "Hymns Ancient and Modern, ed. W. H. Monk, Londres, Novello, 1861, hino 14; harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "abide-with-me/eventide.ly",
    "vozes_ly": [
     "Soprano",
@@ -64,6 +73,14 @@
    },
    "letrista": "Martin Luther (1529); tradução inglesa de Frederic H. Hedge (1853)",
    "compositor": "Martin Luther (melodia atribuída, c. 1529)",
+   "creditos": {
+    "letra": "Martin Luther (1483-1546), 1529",
+    "traducao": "Frederic Henry Hedge (1805-1890), 1853",
+    "musica": "Martin Luther, melodia atribuída, c. 1529",
+    "edicao": "Letra: Hymns for the Church of Christ, Boston, 1853; música: Mutopia Project, digitação de 2008, harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "mighty-fortress/ein_feste_burg.ly",
    "vozes_ly": [
     "Soprano",

@@ -14,6 +14,13 @@
       },
       "letrista": "Anônimo (1885)",
       "compositor": "James Ramsey Murray (1887)",
+      "creditos": {
+        "letra": "Anônimo, 1885 (estrofes 1 e 2)",
+        "musica": "James Ramsey Murray (1841-1905), Mueller, 1887",
+        "edicao": "Hymnal for American Youth, Nova York, 1919, hino 84; as vozes inferiores diferem da edição",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "mueller.ly",
       "vozes_ly": [
         "Soprano",

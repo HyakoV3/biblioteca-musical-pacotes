@@ -14,6 +14,13 @@
       },
       "letrista": "Tradicional inglês (autor desconhecido)",
       "compositor": "Tradicional inglês (melodia anônima; harmonização anônima de 1911)",
+      "creditos": {
+        "letra": "Tradicional inglês (anônimo)",
+        "musica": "Tradicional inglês (melodia anônima)",
+        "edicao": "The Methodist Sunday School Hymnal, Nova York, 1911, hino 66; harmonização sem autor creditado",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "first_noel.ly",
       "vozes_ly": [
         "Soprano",

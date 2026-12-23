@@ -2,7 +2,9 @@
  "_leia": "Gerado por tools/juntar-letras.py a partir de fontes/<pacote>/<hino>/letras.json (os fragmentos são a fonte de verdade: editar lá e regerar). O campo `ly` já traz a pasta do hino.",
  "hinario": {
   "id": "natal",
-  "nome": "Natal"
+  "nome": "Natal",
+  "faixaInicio": 2001,
+  "licenca": "Domínio público: letras, melodias e edições datadas anteriores a 1931 (Brasil: vida + 70 anos; EUA: publicado até 1930). As harmonizações sem autor creditado têm risco médio; veja os créditos de cada hino."
  },
  "hinos": [
   {
@@ -15,6 +17,13 @@
    },
    "letrista": "Joseph Mohr (1818)",
    "compositor": "Franz Xaver Gruber (1818)",
+   "creditos": {
+    "letra": "Joseph Mohr (1792-1848), 1818",
+    "musica": "Franz Xaver Gruber (1787-1863), melodia de 1818",
+    "edicao": "Concordia Publishing House, St. Louis, 1908, hino 42; harmonização sem autor creditado (transcrição do projeto)",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "silent-night/silent-night.ly",
    "vozes_ly": [
     "Soprano",
@@ -59,6 +68,14 @@
    },
    "letrista": "Frederick Oakeley (tradução de 1841, revista; do latim anônimo)",
    "compositor": "John Francis Wade (música atribuída, c. 1743)",
+   "creditos": {
+    "letra": "Anônimo, em latim",
+    "traducao": "Frederick Oakeley (1802-1880), tradução de 1841, revista em 1852",
+    "musica": "John Francis Wade (c. 1711-1786), melodia atribuída, c. 1743",
+    "edicao": "The Hymnal, Protestant Episcopal Church, Nova York, 1916, hino 72; harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "adeste-fideles/adeste_fideles.ly",
    "vozes_ly": [
     "Soprano",
@@ -129,6 +146,13 @@
    },
    "letrista": "Tradicional inglês (autor desconhecido)",
    "compositor": "Tradicional inglês (melodia anônima; harmonização anônima de 1911)",
+   "creditos": {
+    "letra": "Tradicional inglês (anônimo)",
+    "musica": "Tradicional inglês (melodia anônima)",
+    "edicao": "The Methodist Sunday School Hymnal, Nova York, 1911, hino 66; harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "first-noel/first_noel.ly",
    "vozes_ly": [
     "Soprano",
@@ -185,6 +209,13 @@
    },
    "letrista": "Phillips Brooks (1868)",
    "compositor": "Lewis H. Redner (1868)",
+   "creditos": {
+    "letra": "Phillips Brooks (1835-1893), 1868",
+    "musica": "Lewis Henry Redner (1831-1908), St. Louis, 1868",
+    "edicao": "The Chapel Hymnal, Filadélfia, 1898, hino 76; harmonização sem autor provado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "o-little-town/st_louis.ly",
    "vozes_ly": [
     "Soprano",
@@ -245,6 +276,14 @@
    },
    "letrista": "John Mason Neale (tradução de 1851, rev. 1861; do latim anônimo)",
    "compositor": "Cantochão francês (séc. XV); harmonização da edição de 1917",
+   "creditos": {
+    "letra": "Antífonas latinas anônimas (séc. XI)",
+    "traducao": "John Mason Neale (1818-1866), 1851, revista em 1861",
+    "musica": "Cantochão francês anônimo (séc. XV)",
+    "edicao": "Common Service Book of the Lutheran Church, Filadélfia, 1917, hino 1; harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "veni-emmanuel/veni-emmanuel.ly",
    "vozes_ly": [
     "Soprano",
@@ -297,6 +336,13 @@
    },
    "letrista": "William Chatterton Dix (1865)",
    "compositor": "Melodia tradicional inglesa \"Greensleeves\" (séc. XVI)",
+   "creditos": {
+    "letra": "William Chatterton Dix (1837-1898), 1865",
+    "musica": "Greensleeves, melodia tradicional inglesa anônima (séc. XVI)",
+    "edicao": "The Sunday School Hymnal and Service Book, Medford, 1878, Carol 9; harmonização não achada em edição datada",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "what-child-is-this/greensleeves.ly",
    "vozes_ly": [
     "Soprano",
@@ -347,6 +393,13 @@
    },
    "letrista": "Edmund Hamilton Sears (1849)",
    "compositor": "Richard Storrs Willis (1850)",
+   "creditos": {
+    "letra": "Edmund Hamilton Sears (1810-1876), 1849",
+    "musica": "Richard Storrs Willis (1819-1900), Carol, 1850",
+    "edicao": "The Hymnal of the Reformed Church, Filadélfia, 1920, hino 122; harmonização sem autor creditado",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "it-came-upon/carol.ly",
    "vozes_ly": [
     "Soprano",
@@ -417,6 +470,13 @@
    },
    "letrista": "James Montgomery (1816)",
    "compositor": "Henry Thomas Smart (1867)",
+   "creditos": {
+    "letra": "James Montgomery (1771-1854), 1816",
+    "musica": "Henry Thomas Smart (1813-1879), Regent Square, 1866",
+    "edicao": "Psalms and Hymns for Divine Worship, Londres, 1867 (citada, não aberta); conferência parcial com a edição de 1920",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "angels-from-the-realms/regent_square.ly",
    "vozes_ly": [
     "Soprano",
@@ -477,6 +537,13 @@
    },
    "letrista": "Anônimo (1885)",
    "compositor": "James Ramsey Murray (1887)",
+   "creditos": {
+    "letra": "Anônimo, 1885 (estrofes 1 e 2)",
+    "musica": "James Ramsey Murray (1841-1905), Mueller, 1887",
+    "edicao": "Hymnal for American Youth, Nova York, 1919, hino 84; as vozes inferiores diferem da edição",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
    "ly": "away-in-a-manger/mueller.ly",
    "vozes_ly": [
     "Soprano",

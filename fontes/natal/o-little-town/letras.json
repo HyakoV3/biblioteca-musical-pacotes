@@ -14,6 +14,13 @@
       },
       "letrista": "Phillips Brooks (1868)",
       "compositor": "Lewis H. Redner (1868)",
+      "creditos": {
+        "letra": "Phillips Brooks (1835-1893), 1868",
+        "musica": "Lewis Henry Redner (1831-1908), St. Louis, 1868",
+        "edicao": "The Chapel Hymnal, Filadélfia, 1898, hino 76; harmonização sem autor provado",
+        "licenca": "Domínio público",
+        "risco": "medio"
+      },
       "ly": "st_louis.ly",
       "vozes_ly": [
         "Soprano",
