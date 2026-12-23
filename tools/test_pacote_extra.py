@@ -65,6 +65,14 @@ def test_com_procedencia_junta_licenca_faixa_e_creditos():
     assert h["hinos"][0]["creditos"] == CREDITOS and "creditos" not in h["hinos"][1]
 
 
+def test_numerado_vai_para_o_hinario_e_so_aceita_booleano():
+    dados = com_faixa(_dados(faixaInicio=1001, numerado=False), None)
+    h = com_procedencia({"versao": 1, "hinario": {"id": "x", "nome": "X"}, "hinos": [{"numero": 1001}, {"numero": 1002}]}, dados)
+    assert h["hinario"]["numerado"] is False
+    with pytest.raises(ErroFonte):
+        com_faixa(_dados(numerado="nao"), None)
+
+
 @pytest.mark.parametrize("pacote,inicio", [("natal", 2001), ("tradicionais", 1001)])
 def test_fontes_reais_tem_faixa_licenca_e_creditos_validos(pacote, inicio):
     gerar = carregar_script("gerar_exemplo", TOOLS / "gerar-exemplo.py")
