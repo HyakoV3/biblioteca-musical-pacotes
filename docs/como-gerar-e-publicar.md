@@ -81,8 +81,11 @@ Um pacote extra **soma** ao conteúdo do app (docs/FORMATO.md do app, "Pacotes e
 |---|---|---|---|
 | `tradicionais` | Hinos tradicionais | 1001 a 1999 | `fontes/tradicionais/` |
 | `natal` | Natal | 2001 a 2999 | `fontes/natal/` |
+| `civicos` | Hinos cívicos | 3001 a 3999 | `fontes/civicos/` |
 
-O próximo pacote usa `3001 a 3999`, e assim por diante (`k*1000 + 1` a `k*1000 + 999`; os ids `exemplo` e `principal` são reservados).
+O próximo pacote usa `4001 a 4999`, e assim por diante (`k*1000 + 1` a `k*1000 + 999`; os ids `exemplo` e `principal` são reservados).
+
+**Hino a uma voz (pacote `civicos`).** `vozes_ly` pode ter **uma** só voz (uníssono, sem soprano/contralto/tenor/baixo): o gerador lê só essa linha, alinha a letra a ela, e o MusicXML sai só com a pauta de sol (sem pauta de fá vazia). O app já aceita hino com uma voz (sem "Só a minha voz", que exige mais de uma). O `appMinimo` do pacote `civicos` é `1.3.4` (`--app-minimo-extras 1.3.4` no `montar-indice.py`; se o índice reunir vários pacotes extras de versões diferentes, confira o `appMinimo` de cada item).
 
 ### 7.1 Regra de numeração (determinística)
 

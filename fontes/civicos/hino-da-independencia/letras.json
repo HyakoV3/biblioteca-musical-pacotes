@@ -1,0 +1,49 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): tools/juntar-letras.py junta os fragmentos de fontes/civicos/*/ no letras.json único. Cada marca é uma nota com sílaba ('sil-' continua a palavra; '_' nota sem sílaba, a anterior segue nela; '+' junta duas palavras numa nota). Procedência e riscos: ficha.md desta pasta.",
+  "hinario": {
+    "id": "civicos",
+    "nome": "Hinos cívicos"
+  },
+  "hinos": [
+    {
+      "numero": 2,
+      "titulo": "Hino da Independência",
+      "titulos": {
+        "pt": "Hino da Independência",
+        "es": "Himno de la Independencia"
+      },
+      "letrista": "Evaristo da Veiga (1822)",
+      "compositor": "música atribuída a D. Pedro I (1822)",
+      "creditos": {
+        "letra": "Evaristo Ferreira da Veiga (1799-1837), 1822",
+        "musica": "música atribuída a D. Pedro I (1798-1834); autoria disputada",
+        "edicao": "Transcrição própria da linha de canto; fontes: A. La Rosa (Bevilacqua, 1922) e Westley & Davis (Londres, 1830)",
+        "licenca": "Domínio público",
+        "risco": "alto"
+      },
+      "ly": "hino-da-independencia.ly",
+      "vozes_ly": ["Melodia"],
+      "andamento": 100,
+      "estrofes": [
+        [
+          "Já po- deis fi- lhos da",
+          "Pa- _ tria",
+          "ver con- ten- te a mãe gen- til",
+          "Já rai- ou _ a li- ber- da- de",
+          "No o- ri- zon- te do Bra- sil _",
+          "Já rai- ou a li- ber- da- de",
+          "Já rai- ou a li- ber- da- de",
+          "no+o ri- zon- te do Bra- sil",
+          "Bra- va",
+          "gen- te bra- si- lei- ra _ _",
+          "Lon- ge vá _ _",
+          "te- mor ser- vil _ _",
+          "Ou fi- car a pa- tria li- vre",
+          "Ou mor- rer _ pe- lo Bra- sil",
+          "Ou fi- car a pa- tria _",
+          "li- vre Ou mor- rer pe- lo Bra- sil"
+        ]
+      ]
+    }
+  ]
+}

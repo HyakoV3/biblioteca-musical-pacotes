@@ -109,3 +109,15 @@ Estas ferramentas só geram o conteúdo; nada delas vai dentro dos arquivos dos 
 - **`tools/mscx2json`** (código deste repositório, crate `mscx2json` 0.1.0, MIT): usa `roxmltree` (MIT ou Apache-2.0) e `serde_json` (MIT ou Apache-2.0). O código-fonte deste repositório ainda não tem um arquivo `LICENSE` próprio (a licença do código está para ser definida pelo responsável; o `Cargo.toml` declara MIT).
 - **numpy** e **pytest** (BSD-3-Clause e MIT): só nos testes e na análise de timbres.
 - **Bancos de som:** FluidR3_GM (MIT, Frank Wen) só como origem das medições de timbre do app; o pacote de sons publicado vem do **GeneralUser GS** (licença em [`LICENSE-GeneralUser-GS.txt`](../LICENSE-GeneralUser-GS.txt)).
+
+## Pacote "Hinos cívicos" (`civicos`, faixa 3001 a 3999; em preparação, **não publicado**): só a melodia, em uma voz
+
+Hinos a **uma voz** (uníssono): só a linha de canto e a letra, **sem harmonização nem arranjo** (para o Hino Nacional, a Lei 5.700/1971, art. 24, III, manda cantar sempre em uníssono, e o art. 34 veda arranjos vocais que não sejam o de Alberto Nepomuceno). A transcrição é própria do projeto, lida de edições datadas anteriores a 1931 (IMSLP, rótulo "Public Domain" de quem enviou; conferido o que está impresso); nenhuma edição digital recente (Funarte, Musica Brasilis) foi usada. Cada pasta de `fontes/civicos/<hino>/` tem `ficha.md` com autores, óbitos em duas fontes, prazo (o mais restritivo entre Brasil e EUA), SHA-256 do `.ly`, escolhas e dúvidas de transcrição. Não é parecer jurídico.
+
+| Nº local | Hino | Letra / música | Edição da melodia | Risco |
+|---|---|---|---|---|
+| 1 | Hino Nacional | Osório Duque-Estrada (1927) / Francisco Manuel da Silva (1865); texto de 1922 | *Almanack do Correio da Manhã*, 1913 (IMSLP #781140), comparada em parte com o Anexo 7 da Lei 5.700 | médio (conferência parcial com o Anexo; art. 35 da lei não resolvido por advogado) |
+| 2 | Hino da Independência | Evaristo da Veiga (1837) / "música atribuída a D. Pedro I" (1834; autoria disputada) | A. La Rosa, Bevilacqua, 1922 (IMSLP #1022868), só a linha de canto; Westley, 1830, só para conferir o contorno | **alto** (transcrição não verificada nota a nota; o app mostra aviso visível) |
+| 3 | Hino da Proclamação da República | Medeiros e Albuquerque (1934) / Leopoldo Miguez (1902); letra integral do Decreto 171/1890 | Rousseau, Paris, 1899 (IMSLP #784883) | baixo |
+
+**Fora do pacote** (`fontes/civicos/_pendentes/`): Hino à Bandeira (Bilac 1918 / Francisco Braga 1945; *O Malho* nº 183, 1906, IMSLP #646967): só a quadra foi transcrita; o refrão está numa página de 120 ppi que não se lê nota a nota.

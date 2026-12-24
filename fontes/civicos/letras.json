@@ -1,0 +1,207 @@
+{
+ "_leia": "Gerado por tools/juntar-letras.py a partir de fontes/<pacote>/<hino>/letras.json (os fragmentos são a fonte de verdade: editar lá e regerar). O campo `ly` já traz a pasta do hino.",
+ "hinario": {
+  "id": "civicos",
+  "nome": "Hinos cívicos",
+  "faixaInicio": 3001,
+  "licenca": "Domínio público: letras e melodias de autores mortos há mais de 70 anos, em edições datadas anteriores a 1931 (Brasil: vida + 70 anos; EUA: publicado até 1930). Só a melodia em uma voz; sem harmonização.",
+  "numerado": false
+ },
+ "hinos": [
+  {
+   "numero": 1,
+   "titulo": "Hino Nacional Brasileiro",
+   "titulos": {
+    "es": "Himno Nacional Brasileño"
+   },
+   "letrista": "Joaquim Osório Duque-Estrada (1909; texto oficial de 1922)",
+   "compositor": "Francisco Manuel da Silva (1831)",
+   "creditos": {
+    "letra": "Joaquim Osório Duque-Estrada (1864-1927); texto oficial pelo Decreto 15.671/1922 (Lei 5.700/1971, Anexo 6)",
+    "musica": "Francisco Manuel da Silva (1795-1865), melodia de c. 1831; só a linha de canto, em uníssono",
+    "edicao": "Almanack do Correio da Manhã, 1913, pp. 81-87 (melodia); transcrição própria, conferida com o Anexo 7 da Lei 5.700/1971; sem harmonização",
+    "licenca": "Domínio público",
+    "risco": "medio"
+   },
+   "ly": "hino-nacional/hino-nacional.ly",
+   "vozes_ly": [
+    "Melodia"
+   ],
+   "andamento": 120,
+   "estrofes": [
+    [
+     "Ou- vi- ram do+I- pi- ran- ga+as mar- gens plá- ci- das",
+     "De+um po- vo+he- rói- co+o bra- do re- tum- ban- te",
+     "E+o sol da li- ber- da- de+em rai- os ful- gi- dos",
+     "Bri- lhou no céu da Pá- tria nes- se+ins- tan- te",
+     "Se+o pe- nhor des- sa+i- gual- da- de",
+     "Con- se- gui- mos con- quis- tar com bra- ço for- te",
+     "Em teu sei- o ó Li- ber- da- de",
+     "De- sa- fi- a+o nos- so pei- to+a pró- pria mor- te",
+     "Ó Pátria a- mada I- do- la- tra- da Sal- ve Sal- ve",
+     "Bra- sil um so- nho+in- ten- so+um ra- io ví- vi- do",
+     "De+a- mor e de+es- pe- ran- ça+à ter- ra des- ce",
+     "Se+em teu for- mo- so céu ri- so- nho+e lím- pi- do",
+     "A+i- ma- gem do Cru- zei- ro res- plan- de- ce",
+     "Gi- gan- te pe- la pró- pria na- tu- re- za",
+     "És be- lo+és for- te+im- pá- vi- do co- los- so",
+     "E+o teu fu- tu- ro+es- pe- lha+es- sa gran- de- za",
+     "Terra a- do- ra- da",
+     "En- tre+ou- tras mil",
+     "És tu Bra- sil",
+     "Ó Pá- tria+a- ma- da",
+     "Dos fi- lhos des- te so- lo+és mãe gen- til",
+     "Pá- tria+a- ma- da",
+     "Bra- sil"
+    ],
+    [
+     "Dei- ta- do+e- ter- na- men- te+em ber- ço+es- plên- di- do",
+     "Ao som do mar e+à luz do céu pro- fun- do",
+     "Ful- gu- ras+ó Bra- sil flo- rão da A- mé- ri- ca",
+     "I- lu- mi- na- do+ao sol do No- vo Mun- do",
+     "Do que+a ter- ra mais gar- ri- da",
+     "Teus ri- so- nhos lin- dos cam- pos têm mais flo- res",
+     "“Nos- sos bos- _ ques têm mais vi- da”",
+     "“Nos- sa vi- da” no teu sei- o “mais a- mo- res”",
+     "Ó Pátria a- mada I- do- la- tra- da Sal- ve Sal- ve",
+     "Bra- sil de+a- mor e- ter- no se- ja sím- bo- lo",
+     "O lá- ba- ro que+os- ten- tas es- tre- la- do",
+     "E di- ga+o ver- de lou- ro des- ta flâ- mu- la",
+     "Paz no fu- tu- ro+e gló- ria no pas- sa- do",
+     "Mas se+er- gues da jus- ti- ça+a cla- va for- te",
+     "Ve- rás que+um fi- lho teu não fo- ge+à lu- ta",
+     "Nem te- me quem te+a- do- ra+a pró- pria mor- te",
+     "Terra a- do- ra- da",
+     "En- tre+ou- tras mil",
+     "És tu Bra- sil",
+     "Ó Pá- tria+a- ma- da",
+     "Dos fi- lhos des- te so- lo+és mãe gen- til",
+     "Pá- tria+a- ma- da",
+     "Bra- sil"
+    ]
+   ]
+  },
+  {
+   "numero": 2,
+   "titulo": "Hino da Independência",
+   "titulos": {
+    "pt": "Hino da Independência",
+    "es": "Himno de la Independencia"
+   },
+   "letrista": "Evaristo da Veiga (1822)",
+   "compositor": "música atribuída a D. Pedro I (1822)",
+   "creditos": {
+    "letra": "Evaristo Ferreira da Veiga (1799-1837), 1822",
+    "musica": "música atribuída a D. Pedro I (1798-1834); autoria disputada",
+    "edicao": "Transcrição própria da linha de canto; fontes: A. La Rosa (Bevilacqua, 1922) e Westley & Davis (Londres, 1830)",
+    "licenca": "Domínio público",
+    "risco": "alto"
+   },
+   "ly": "hino-da-independencia/hino-da-independencia.ly",
+   "vozes_ly": [
+    "Melodia"
+   ],
+   "andamento": 100,
+   "estrofes": [
+    [
+     "Já po- deis fi- lhos da",
+     "Pa- _ tria",
+     "ver con- ten- te a mãe gen- til",
+     "Já rai- ou _ a li- ber- da- de",
+     "No o- ri- zon- te do Bra- sil _",
+     "Já rai- ou a li- ber- da- de",
+     "Já rai- ou a li- ber- da- de",
+     "no+o ri- zon- te do Bra- sil",
+     "Bra- va",
+     "gen- te bra- si- lei- ra _ _",
+     "Lon- ge vá _ _",
+     "te- mor ser- vil _ _",
+     "Ou fi- car a pa- tria li- vre",
+     "Ou mor- rer _ pe- lo Bra- sil",
+     "Ou fi- car a pa- tria _",
+     "li- vre Ou mor- rer pe- lo Bra- sil"
+    ]
+   ]
+  },
+  {
+   "numero": 3,
+   "titulo": "Hino da Proclamação da República",
+   "titulos": {
+    "es": "Himno de la Proclamación de la República",
+    "en": "Hymn of the Proclamation of the Republic"
+   },
+   "letrista": "Medeiros e Albuquerque (1890)",
+   "compositor": "Leopoldo Miguez (1890)",
+   "creditos": {
+    "letra": "José Joaquim de Campos da Costa de Medeiros e Albuquerque (1867-1934), 1890; texto do Decreto 171/1890",
+    "musica": "Leopoldo Miguez (1850-1902), 1890; só a linha de canto",
+    "edicao": "Melodia: Rousseau, Paris, 1899 (transcrição própria); letra: Decreto 171/1890, art. 2",
+    "licenca": "Domínio público",
+    "risco": "baixo"
+   },
+   "ly": "hino-da-proclamacao/hino-da-proclamacao.ly",
+   "vozes_ly": [
+    "Melodia"
+   ],
+   "andamento": 104,
+   "estrofes": [
+    [
+     "Se- ja+um pal- lio de luz des- do- bra- do",
+     "sob a lar- ga+am- pli- dão des- tes céos",
+     "es- te can- to re- bel, que+o Pas- sa- do",
+     "vem re- mir dos mais tor- pes la- béos!",
+     "Se- ja+um hym- no de glo- ria que fal- le",
+     "de+es- pe- ran- ças de+um no- vo por- vir!",
+     "Com vi- sões de tri- um- phos em- ba- le",
+     "quem por el- le luc- tan- do sur- gir!",
+     "Li- ber- da- de!",
+     "Li- ber- da- de!",
+     "a- bre+as a- zas so- bre nós!",
+     "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+    ],
+    [
+     "Nós nem cre- mos que+es- cra- vos ou- tr'o- ra",
+     "te- nha+ha- vi- do+em tão no- bre pa- iz...",
+     "Ho- je+o ru- bro lam- pe- jo da+au- ro- ra",
+     "a- cha+ir- mãos, não ty- ran- nos hos- tis.",
+     "So- mos to- dos i- guaes! Ao fu- tu- ro",
+     "sa- be- re- mos, u- ni- dos, le- var",
+     "nos- so+au- gus- to+es- tan- dar- te que, pu- ro,",
+     "bri- lha+o- van- te, da Pa- tria no+al- tar!",
+     "Li- ber- da- de!",
+     "Li- ber- da- de!",
+     "a- bre+as a- zas so- bre nós!",
+     "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+    ],
+    [
+     "Si+é mis- ter que de pei- tos va- len- tes",
+     "ha- ja san- gue no vos- so pen- dão,",
+     "san- gue+vi- vo do+he- ró- e Ti- ra- den- tes",
+     "bap- ti- sou es- te+au- daz pa- vi- lhão!",
+     "Men- sa- gei- ros de paz, paz que- re- mos,",
+     "E' de+a- mor nos- sa for- ça+e po- der,",
+     "mas da guer- ra tran- ses su- pre- mos _",
+     "heis de ver- nos luc- tar e ven- cer!",
+     "Li- ber- da- de!",
+     "Li- ber- da- de!",
+     "a- bre+as a- zas so- bre nós!",
+     "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+    ],
+    [
+     "Do+Y- pi- ran- ga+é pre- ci- so que+o bra- do",
+     "Se- ja+um gri- to so- ber- bo de fé!",
+     "O Bra- zil já sur- giu li- ber- ta- do",
+     "so- bre+as pur- pu- ras re- gias de pé!",
+     "E- ia, pois, Bra- zi- lei- ros, a- van- te!",
+     "Ver- des lou- ros co- lha- mos lou- çãos!",
+     "Se- ja+o nos- so pa- iz, tri- um- phan- te,",
+     "li- vre ter- ra de li- vres ir- mãos!",
+     "Li- ber- da- de!",
+     "Li- ber- da- de!",
+     "a- bre+as a- zas so- bre nós!",
+     "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+    ]
+   ]
+  }
+ ]
+}

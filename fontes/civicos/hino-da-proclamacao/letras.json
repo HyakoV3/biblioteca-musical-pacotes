@@ -1,0 +1,89 @@
+{
+  "_leia": "FRAGMENTO de letras.json (formato de tools/gerar-exemplo.py): o juntar-letras.py junta os fragmentos de fontes/civicos/*/ no letras.json único. Cada marca é uma nota com sílaba ('sil-' continua a palavra; '+' junta duas palavras numa nota; '_' nota sem sílaba). Procedência e riscos: ficha.md desta pasta.",
+  "hinario": {
+    "id": "civicos",
+    "nome": "Hinos cívicos"
+  },
+  "hinos": [
+    {
+      "numero": 3,
+      "titulo": "Hino da Proclamação da República",
+      "titulos": {
+        "es": "Himno de la Proclamación de la República",
+        "en": "Hymn of the Proclamation of the Republic"
+      },
+      "letrista": "Medeiros e Albuquerque (1890)",
+      "compositor": "Leopoldo Miguez (1890)",
+      "creditos": {
+        "letra": "José Joaquim de Campos da Costa de Medeiros e Albuquerque (1867-1934), 1890; texto do Decreto 171/1890",
+        "musica": "Leopoldo Miguez (1850-1902), 1890; só a linha de canto",
+        "edicao": "Melodia: Rousseau, Paris, 1899 (transcrição própria); letra: Decreto 171/1890, art. 2",
+        "licenca": "Domínio público",
+        "risco": "baixo"
+      },
+      "ly": "hino-da-proclamacao.ly",
+      "vozes_ly": [
+        "Melodia"
+      ],
+      "andamento": 104,
+      "estrofes": [
+        [
+          "Se- ja+um pal- lio de luz des- do- bra- do",
+          "sob a lar- ga+am- pli- dão des- tes céos",
+          "es- te can- to re- bel, que+o Pas- sa- do",
+          "vem re- mir dos mais tor- pes la- béos!",
+          "Se- ja+um hym- no de glo- ria que fal- le",
+          "de+es- pe- ran- ças de+um no- vo por- vir!",
+          "Com vi- sões de tri- um- phos em- ba- le",
+          "quem por el- le luc- tan- do sur- gir!",
+          "Li- ber- da- de!",
+          "Li- ber- da- de!",
+          "a- bre+as a- zas so- bre nós!",
+          "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+        ],
+        [
+          "Nós nem cre- mos que+es- cra- vos ou- tr'o- ra",
+          "te- nha+ha- vi- do+em tão no- bre pa- iz...",
+          "Ho- je+o ru- bro lam- pe- jo da+au- ro- ra",
+          "a- cha+ir- mãos, não ty- ran- nos hos- tis.",
+          "So- mos to- dos i- guaes! Ao fu- tu- ro",
+          "sa- be- re- mos, u- ni- dos, le- var",
+          "nos- so+au- gus- to+es- tan- dar- te que, pu- ro,",
+          "bri- lha+o- van- te, da Pa- tria no+al- tar!",
+          "Li- ber- da- de!",
+          "Li- ber- da- de!",
+          "a- bre+as a- zas so- bre nós!",
+          "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+        ],
+        [
+          "Si+é mis- ter que de pei- tos va- len- tes",
+          "ha- ja san- gue no vos- so pen- dão,",
+          "san- gue+vi- vo do+he- ró- e Ti- ra- den- tes",
+          "bap- ti- sou es- te+au- daz pa- vi- lhão!",
+          "Men- sa- gei- ros de paz, paz que- re- mos,",
+          "E' de+a- mor nos- sa for- ça+e po- der,",
+          "mas da guer- ra tran- ses su- pre- mos _",
+          "heis de ver- nos luc- tar e ven- cer!",
+          "Li- ber- da- de!",
+          "Li- ber- da- de!",
+          "a- bre+as a- zas so- bre nós!",
+          "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+        ],
+        [
+          "Do+Y- pi- ran- ga+é pre- ci- so que+o bra- do",
+          "Se- ja+um gri- to so- ber- bo de fé!",
+          "O Bra- zil já sur- giu li- ber- ta- do",
+          "so- bre+as pur- pu- ras re- gias de pé!",
+          "E- ia, pois, Bra- zi- lei- ros, a- van- te!",
+          "Ver- des lou- ros co- lha- mos lou- çãos!",
+          "Se- ja+o nos- so pa- iz, tri- um- phan- te,",
+          "li- vre ter- ra de li- vres ir- mãos!",
+          "Li- ber- da- de!",
+          "Li- ber- da- de!",
+          "a- bre+as a- zas so- bre nós!",
+          "Das luc- tas na _ tem- pes- ta- de dá que+ou- ça- mos tu- a voz!"
+        ]
+      ]
+    }
+  ]
+}
